@@ -1,0 +1,1703 @@
+source,type,name,p_id,date,ta,near_bom_id
+cws,wunderground,IVCTMELB4,83,1/12/2022,22.06,400
+cws,wunderground,IVCTMELB4,83,2/12/2022,26.61,400
+cws,wunderground,IVCTMELB4,83,3/12/2022,33.83,400
+cws,wunderground,IVCTMELB4,83,4/12/2022,36.83,400
+cws,wunderground,IVCTMELB4,83,5/12/2022,20.9,400
+cws,wunderground,IVCTMELB4,83,6/12/2022,24.5,400
+cws,wunderground,IVCTMELB4,83,7/12/2022,22.56,400
+cws,wunderground,IVCTMELB4,83,8/12/2022,18.72,400
+cws,wunderground,IVCTMELB4,83,9/12/2022,20.89,400
+cws,wunderground,IVCTMELB4,83,10/12/2022,28.56,400
+cws,wunderground,IVCTMELB4,83,11/12/2022,30.5,400
+cws,wunderground,IVCTMELB4,83,12/12/2022,18.5,400
+cws,wunderground,IVCTMELB4,83,13/12/2022,17.94,400
+cws,wunderground,IVCTMELB4,83,14/12/2022,17.28,400
+cws,wunderground,IVCTMELB4,83,15/12/2022,19.56,400
+cws,wunderground,IVCTMELB4,83,16/12/2022,21.39,400
+cws,wunderground,IVCTMELB4,83,17/12/2022,26.89,400
+cws,wunderground,IVCTMELB4,83,18/12/2022,28.39,400
+cws,wunderground,IVCTMELB4,83,19/12/2022,29.17,400
+cws,wunderground,IVCTMELB4,83,20/12/2022,31.94,400
+cws,wunderground,IVCTMELB4,83,21/12/2022,31.72,400
+cws,wunderground,IVCTMELB4,83,22/12/2022,29.44,400
+cws,wunderground,IVCTMELB4,83,23/12/2022,25.78,400
+cws,wunderground,IVCTMELB4,83,24/12/2022,27.22,400
+cws,wunderground,IVCTMELB4,83,25/12/2022,35,400
+cws,wunderground,IVCTMELB4,83,26/12/2022,29.39,400
+cws,wunderground,IVCTMELB4,83,27/12/2022,40.5,400
+cws,wunderground,IVCTMELB4,83,28/12/2022,29.39,400
+cws,wunderground,IVCTMELB4,83,29/12/2022,20.56,400
+cws,wunderground,IVCTMELB4,83,30/12/2022,29.28,400
+cws,wunderground,IVCTMELB4,83,31/12/2022,32.44,400
+cws,wunderground,IVCTMELB4,83,1/01/2023,40.06,400
+cws,wunderground,IVCTMELB4,83,2/01/2023,34.72,400
+cws,wunderground,IVCTMELB4,83,3/01/2023,24,400
+cws,wunderground,IVCTMELB4,83,4/01/2023,17.33,400
+cws,wunderground,IVCTMELB4,83,5/01/2023,23.22,400
+cws,wunderground,IVCTMELB4,83,6/01/2023,29.94,400
+cws,wunderground,IVCTMELB4,83,7/01/2023,33.44,400
+cws,wunderground,IVCTMELB4,83,8/01/2023,36.83,400
+cws,wunderground,IVCTMELB4,83,9/01/2023,28.67,400
+cws,wunderground,IVCTMELB4,83,10/01/2023,26.11,400
+cws,wunderground,IVCTMELB4,83,11/01/2023,33.44,400
+cws,wunderground,IVCTMELB4,83,12/01/2023,27.44,400
+cws,wunderground,IVCTMELB4,83,13/01/2023,28.61,400
+cws,wunderground,IVCTMELB4,83,14/01/2023,40,400
+cws,wunderground,IVCTMELB4,83,15/01/2023,23.61,400
+cws,wunderground,IVCTMELB4,83,16/01/2023,30.17,400
+cws,wunderground,IVCTMELB4,83,17/01/2023,38.17,400
+cws,wunderground,IVCTMELB4,83,18/01/2023,22.72,400
+cws,wunderground,IVCTMELB4,83,19/01/2023,22.11,400
+cws,wunderground,IVCTMELB4,83,20/01/2023,25.06,400
+cws,wunderground,IVCTMELB4,83,21/01/2023,26.33,400
+cws,wunderground,IVCTMELB4,83,22/01/2023,27.11,400
+cws,wunderground,IVCTMELB4,83,23/01/2023,31.39,400
+cws,wunderground,IVCTMELB4,83,24/01/2023,29.56,400
+cws,wunderground,IVCTMELB4,83,25/01/2023,31.94,400
+cws,wunderground,IVCTMELB4,83,26/01/2023,24.56,400
+cws,wunderground,IVCTMELB4,83,27/01/2023,31.5,400
+cws,wunderground,IVCTMELB4,83,28/01/2023,35.39,400
+cws,wunderground,IVCTMELB4,83,29/01/2023,24.06,400
+cws,wunderground,IVCTMELB4,83,30/01/2023,22.67,400
+cws,wunderground,IVCTMELB4,83,31/01/2023,25.83,400
+cws,wunderground,IVCTMELB4,83,1/02/2023,21.56,400
+cws,wunderground,IVCTMELB4,83,2/02/2023,22.06,400
+cws,wunderground,IVCTMELB4,83,3/02/2023,18.67,400
+cws,wunderground,IVCTMELB4,83,4/02/2023,22.78,400
+cws,wunderground,IVCTMELB4,83,5/02/2023,20.33,400
+cws,wunderground,IVCTMELB4,83,6/02/2023,26,400
+cws,wunderground,IVCTMELB4,83,7/02/2023,24.39,400
+cws,wunderground,IVCTMELB4,83,8/02/2023,25.39,400
+cws,wunderground,IVCTMELB4,83,9/02/2023,30.33,400
+cws,wunderground,IVCTMELB4,83,10/02/2023,28.83,400
+cws,wunderground,IVCTMELB4,83,11/02/2023,28.33,400
+cws,wunderground,IVCTMELB4,83,12/02/2023,23.11,400
+cws,wunderground,IVCTMELB4,83,13/02/2023,22.22,400
+cws,wunderground,IVCTMELB4,83,14/02/2023,25.28,400
+cws,wunderground,IVCTMELB4,83,15/02/2023,34.44,400
+cws,wunderground,IVCTMELB4,83,16/02/2023,39.39,400
+cws,wunderground,IVCTMELB4,83,17/02/2023,41.78,400
+cws,wunderground,IVCTMELB4,83,18/02/2023,27.67,400
+cws,wunderground,IVCTMELB4,83,19/02/2023,31.06,400
+cws,wunderground,IVCTMELB4,83,20/02/2023,27.39,400
+cws,wunderground,IVCTMELB4,83,21/02/2023,24.22,400
+cws,wunderground,IVCTMELB4,83,22/02/2023,34.39,400
+cws,wunderground,IVCTMELB4,83,23/02/2023,36.83,400
+cws,wunderground,IVCTMELB4,83,24/02/2023,35.11,400
+cws,wunderground,IVCTMELB4,83,25/02/2023,26.56,400
+cws,wunderground,IVCTMELB4,83,26/02/2023,24.67,400
+cws,wunderground,IVCTMELB4,83,27/02/2023,21.61,400
+cws,wunderground,IVCTMELB4,83,28/02/2023,17.61,400
+cws,wunderground,IMELBO2530,119,1/12/2022,19.11,300
+cws,wunderground,IMELBO2530,119,2/12/2022,26.17,300
+cws,wunderground,IMELBO2530,119,3/12/2022,31.72,300
+cws,wunderground,IMELBO2530,119,4/12/2022,34.11,300
+cws,wunderground,IMELBO2530,119,5/12/2022,17.9,300
+cws,wunderground,IMELBO2530,119,6/12/2022,21.94,300
+cws,wunderground,IMELBO2530,119,7/12/2022,20.78,300
+cws,wunderground,IMELBO2530,119,8/12/2022,16.17,300
+cws,wunderground,IMELBO2530,119,9/12/2022,18.22,300
+cws,wunderground,IMELBO2530,119,10/12/2022,26.94,300
+cws,wunderground,IMELBO2530,119,11/12/2022,28.22,300
+cws,wunderground,IMELBO2530,119,12/12/2022,14.56,300
+cws,wunderground,IMELBO2530,119,13/12/2022,17.61,300
+cws,wunderground,IMELBO2530,119,14/12/2022,16.89,300
+cws,wunderground,IMELBO2530,119,15/12/2022,16.06,300
+cws,wunderground,IMELBO2530,119,16/12/2022,20.44,300
+cws,wunderground,IMELBO2530,119,17/12/2022,22.72,300
+cws,wunderground,IMELBO2530,119,18/12/2022,24.44,300
+cws,wunderground,IMELBO2530,119,19/12/2022,27.94,300
+cws,wunderground,IMELBO2530,119,20/12/2022,28.61,300
+cws,wunderground,IMELBO2530,119,21/12/2022,29.94,300
+cws,wunderground,IMELBO2530,119,22/12/2022,25.72,300
+cws,wunderground,IMELBO2530,119,23/12/2022,25.67,300
+cws,wunderground,IMELBO2530,119,24/12/2022,26.94,300
+cws,wunderground,IMELBO2530,119,25/12/2022,34.72,300
+cws,wunderground,IMELBO2530,119,26/12/2022,34.06,300
+cws,wunderground,IMELBO2530,119,27/12/2022,37.67,300
+cws,wunderground,IMELBO2530,119,28/12/2022,29.33,300
+cws,wunderground,IMELBO2530,119,29/12/2022,19.56,300
+cws,wunderground,IMELBO2530,119,30/12/2022,30.67,300
+cws,wunderground,IMELBO2530,119,31/12/2022,31.44,300
+cws,wunderground,IMELBO2530,119,1/01/2023,36.28,300
+cws,wunderground,IMELBO2530,119,2/01/2023,31.22,300
+cws,wunderground,IMELBO2530,119,3/01/2023,20.94,300
+cws,wunderground,IMELBO2530,119,4/01/2023,16.89,300
+cws,wunderground,IMELBO2530,119,5/01/2023,23.94,300
+cws,wunderground,IMELBO2530,119,6/01/2023,26,300
+cws,wunderground,IMELBO2530,119,7/01/2023,30.11,300
+cws,wunderground,IMELBO2530,119,8/01/2023,19.33,300
+cws,wunderground,IMELBO2530,119,9/01/2023,29.28,300
+cws,wunderground,IMELBO2530,119,10/01/2023,25.83,300
+cws,wunderground,IMELBO2530,119,11/01/2023,35.5,300
+cws,wunderground,IMELBO2530,119,12/01/2023,27.67,300
+cws,wunderground,IMELBO2530,119,13/01/2023,27.72,300
+cws,wunderground,IMELBO2530,119,14/01/2023,37.44,300
+cws,wunderground,IMELBO2530,119,15/01/2023,23.72,300
+cws,wunderground,IMELBO2530,119,16/01/2023,29.94,300
+cws,wunderground,IMELBO2530,119,17/01/2023,36.44,300
+cws,wunderground,IMELBO2530,119,18/01/2023,20.11,300
+cws,wunderground,IMELBO2530,119,19/01/2023,19.22,300
+cws,wunderground,IMELBO2530,119,20/01/2023,24.06,300
+cws,wunderground,IMELBO2530,119,21/01/2023,26.89,300
+cws,wunderground,IMELBO2530,119,22/01/2023,26.61,300
+cws,wunderground,IMELBO2530,119,23/01/2023,29.22,300
+cws,wunderground,IMELBO2530,119,24/01/2023,28.17,300
+cws,wunderground,IMELBO2530,119,25/01/2023,31.94,300
+cws,wunderground,IMELBO2530,119,26/01/2023,23.94,300
+cws,wunderground,IMELBO2530,119,27/01/2023,31.06,300
+cws,wunderground,IMELBO2530,119,28/01/2023,34.5,300
+cws,wunderground,IMELBO2530,119,29/01/2023,23.56,300
+cws,wunderground,IMELBO2530,119,30/01/2023,22.5,300
+cws,wunderground,IMELBO2530,119,31/01/2023,24.17,300
+cws,wunderground,IMELBO2530,119,1/02/2023,20.83,300
+cws,wunderground,IMELBO2530,119,2/02/2023,19.33,300
+cws,wunderground,IMELBO2530,119,3/02/2023,17.89,300
+cws,wunderground,IMELBO2530,119,4/02/2023,21.06,300
+cws,wunderground,IMELBO2530,119,5/02/2023,20.06,300
+cws,wunderground,IMELBO2530,119,6/02/2023,21.89,300
+cws,wunderground,IMELBO2530,119,7/02/2023,23.22,300
+cws,wunderground,IMELBO2530,119,8/02/2023,23.39,300
+cws,wunderground,IMELBO2530,119,9/02/2023,30.11,300
+cws,wunderground,IMELBO2530,119,10/02/2023,30.89,300
+cws,wunderground,IMELBO2530,119,11/02/2023,29.94,300
+cws,wunderground,IMELBO2530,119,12/02/2023,21.94,300
+cws,wunderground,IMELBO2530,119,13/02/2023,16.67,300
+cws,wunderground,IMELBO2530,119,14/02/2023,25.28,300
+cws,wunderground,IMELBO2530,119,15/02/2023,33.06,300
+cws,wunderground,IMELBO2530,119,16/02/2023,37.33,300
+cws,wunderground,IMELBO2530,119,17/02/2023,27.67,300
+cws,wunderground,IMELBO2530,119,18/02/2023,25.94,300
+cws,wunderground,IMELBO2530,119,19/02/2023,29.17,300
+cws,wunderground,IMELBO2530,119,20/02/2023,28.44,300
+cws,wunderground,IMELBO2530,119,21/02/2023,23.67,300
+cws,wunderground,IMELBO2530,119,22/02/2023,31.89,300
+cws,wunderground,IMELBO2530,119,23/02/2023,32.5,300
+cws,wunderground,IMELBO2530,119,24/02/2023,32.44,300
+cws,wunderground,IMELBO2530,119,25/02/2023,23.83,300
+cws,wunderground,IMELBO2530,119,26/02/2023,24.56,300
+cws,wunderground,IMELBO2530,119,27/02/2023,19,300
+cws,wunderground,IMELBO2530,119,28/02/2023,17.44,300
+cws,wunderground,IMELBO3195,134,1/12/2022,20.39,300
+cws,wunderground,IMELBO3195,134,2/12/2022,27.44,300
+cws,wunderground,IMELBO3195,134,3/12/2022,32.33,300
+cws,wunderground,IMELBO3195,134,4/12/2022,35.11,300
+cws,wunderground,IMELBO3195,134,5/12/2022,17.7,300
+cws,wunderground,IMELBO3195,134,6/12/2022,22.11,300
+cws,wunderground,IMELBO3195,134,7/12/2022,21.17,300
+cws,wunderground,IMELBO3195,134,8/12/2022,15.61,300
+cws,wunderground,IMELBO3195,134,9/12/2022,18.89,300
+cws,wunderground,IMELBO3195,134,10/12/2022,27.94,300
+cws,wunderground,IMELBO3195,134,11/12/2022,29.94,300
+cws,wunderground,IMELBO3195,134,12/12/2022,17,300
+cws,wunderground,IMELBO3195,134,13/12/2022,17.72,300
+cws,wunderground,IMELBO3195,134,14/12/2022,16.44,300
+cws,wunderground,IMELBO3195,134,15/12/2022,17.22,300
+cws,wunderground,IMELBO3195,134,16/12/2022,20.44,300
+cws,wunderground,IMELBO3195,134,17/12/2022,23,300
+cws,wunderground,IMELBO3195,134,18/12/2022,24.56,300
+cws,wunderground,IMELBO3195,134,19/12/2022,27.78,300
+cws,wunderground,IMELBO3195,134,20/12/2022,29.5,300
+cws,wunderground,IMELBO3195,134,21/12/2022,30,300
+cws,wunderground,IMELBO3195,134,22/12/2022,27.06,300
+cws,wunderground,IMELBO3195,134,23/12/2022,26.22,300
+cws,wunderground,IMELBO3195,134,24/12/2022,27.83,300
+cws,wunderground,IMELBO3195,134,25/12/2022,35.56,300
+cws,wunderground,IMELBO3195,134,26/12/2022,37.5,300
+cws,wunderground,IMELBO3195,134,27/12/2022,39.61,300
+cws,wunderground,IMELBO3195,134,28/12/2022,28.89,300
+cws,wunderground,IMELBO3195,134,29/12/2022,19.44,300
+cws,wunderground,IMELBO3195,134,30/12/2022,31.5,300
+cws,wunderground,IMELBO3195,134,31/12/2022,32.67,300
+cws,wunderground,IMELBO3195,134,1/01/2023,37.33,300
+cws,wunderground,IMELBO3195,134,2/01/2023,33.5,300
+cws,wunderground,IMELBO3195,134,3/01/2023,21.22,300
+cws,wunderground,IMELBO3195,134,4/01/2023,17.06,300
+cws,wunderground,IMELBO3195,134,5/01/2023,24.28,300
+cws,wunderground,IMELBO3195,134,6/01/2023,28,300
+cws,wunderground,IMELBO3195,134,7/01/2023,31.78,300
+cws,wunderground,IMELBO3195,134,8/01/2023,35,300
+cws,wunderground,IMELBO3195,134,9/01/2023,30.56,300
+cws,wunderground,IMELBO3195,134,10/01/2023,26.89,300
+cws,wunderground,IMELBO3195,134,11/01/2023,37,300
+cws,wunderground,IMELBO3195,134,12/01/2023,28,300
+cws,wunderground,IMELBO3195,134,13/01/2023,28.56,300
+cws,wunderground,IMELBO3195,134,14/01/2023,38.67,300
+cws,wunderground,IMELBO3195,134,15/01/2023,22.33,300
+cws,wunderground,IMELBO3195,134,16/01/2023,30.5,300
+cws,wunderground,IMELBO3195,134,17/01/2023,38.06,300
+cws,wunderground,IMELBO3195,134,18/01/2023,22,300
+cws,wunderground,IMELBO3195,134,19/01/2023,20.06,300
+cws,wunderground,IMELBO3195,134,20/01/2023,24.44,300
+cws,wunderground,IMELBO3195,134,21/01/2023,29.11,300
+cws,wunderground,IMELBO3195,134,22/01/2023,25.17,300
+cws,wunderground,IMELBO3195,134,23/01/2023,30.17,300
+cws,wunderground,IMELBO3195,134,24/01/2023,28.39,300
+cws,wunderground,IMELBO3195,134,25/01/2023,32.56,300
+cws,wunderground,IMELBO3195,134,26/01/2023,23.5,300
+cws,wunderground,IMELBO3195,134,27/01/2023,32.61,300
+cws,wunderground,IMELBO3195,134,28/01/2023,35.5,300
+cws,wunderground,IMELBO3195,134,29/01/2023,24,300
+cws,wunderground,IMELBO3195,134,30/01/2023,21.89,300
+cws,wunderground,IMELBO3195,134,31/01/2023,25.39,300
+cws,wunderground,IMELBO3195,134,1/02/2023,22.67,300
+cws,wunderground,IMELBO3195,134,2/02/2023,22.06,300
+cws,wunderground,IMELBO3195,134,3/02/2023,18.22,300
+cws,wunderground,IMELBO3195,134,4/02/2023,20.22,300
+cws,wunderground,IMELBO3195,134,5/02/2023,20.11,300
+cws,wunderground,IMELBO3195,134,6/02/2023,22.83,300
+cws,wunderground,IMELBO3195,134,7/02/2023,23.5,300
+cws,wunderground,IMELBO3195,134,8/02/2023,24.56,300
+cws,wunderground,IMELBO3195,134,9/02/2023,30.72,300
+cws,wunderground,IMELBO3195,134,10/02/2023,31.11,300
+cws,wunderground,IMELBO3195,134,11/02/2023,32.94,300
+cws,wunderground,IMELBO3195,134,12/02/2023,20.56,300
+cws,wunderground,IMELBO3195,134,13/02/2023,19.67,300
+cws,wunderground,IMELBO3195,134,14/02/2023,25.28,300
+cws,wunderground,IMELBO3195,134,15/02/2023,32.56,300
+cws,wunderground,IMELBO3195,134,16/02/2023,38.44,300
+cws,wunderground,IMELBO3195,134,17/02/2023,40.72,300
+cws,wunderground,IMELBO3195,134,18/02/2023,26.06,300
+cws,wunderground,IMELBO3195,134,19/02/2023,29.5,300
+cws,wunderground,IMELBO3195,134,20/02/2023,27.89,300
+cws,wunderground,IMELBO3195,134,21/02/2023,23,300
+cws,wunderground,IMELBO3195,134,22/02/2023,32.78,300
+cws,wunderground,IMELBO3195,134,23/02/2023,32.56,300
+cws,wunderground,IMELBO3195,134,24/02/2023,33.33,300
+cws,wunderground,IMELBO3195,134,25/02/2023,26.67,300
+cws,wunderground,IMELBO3195,134,26/02/2023,25,300
+cws,wunderground,IMELBO3195,134,27/02/2023,19.5,300
+cws,wunderground,IMELBO3195,134,28/02/2023,18.39,300
+cws,wunderground,IVICTORI61,135,1/12/2022,20.56,300
+cws,wunderground,IVICTORI61,135,2/12/2022,28.78,300
+cws,wunderground,IVICTORI61,135,3/12/2022,32.83,300
+cws,wunderground,IVICTORI61,135,4/12/2022,34.78,300
+cws,wunderground,IVICTORI61,135,5/12/2022,16.7,300
+cws,wunderground,IVICTORI61,135,6/12/2022,21.39,300
+cws,wunderground,IVICTORI61,135,7/12/2022,20.83,300
+cws,wunderground,IVICTORI61,135,8/12/2022,16.39,300
+cws,wunderground,IVICTORI61,135,9/12/2022,17.72,300
+cws,wunderground,IVICTORI61,135,10/12/2022,26.17,300
+cws,wunderground,IVICTORI61,135,11/12/2022,27.5,300
+cws,wunderground,IVICTORI61,135,12/12/2022,16.33,300
+cws,wunderground,IVICTORI61,135,13/12/2022,16.78,300
+cws,wunderground,IVICTORI61,135,14/12/2022,15.67,300
+cws,wunderground,IVICTORI61,135,15/12/2022,16.44,300
+cws,wunderground,IVICTORI61,135,16/12/2022,18.89,300
+cws,wunderground,IVICTORI61,135,17/12/2022,22.22,300
+cws,wunderground,IVICTORI61,135,18/12/2022,23.28,300
+cws,wunderground,IVICTORI61,135,19/12/2022,27.28,300
+cws,wunderground,IVICTORI61,135,20/12/2022,27.33,300
+cws,wunderground,IVICTORI61,135,21/12/2022,28.39,300
+cws,wunderground,IVICTORI61,135,22/12/2022,24.5,300
+cws,wunderground,IVICTORI61,135,23/12/2022,26.44,300
+cws,wunderground,IVICTORI61,135,24/12/2022,27.11,300
+cws,wunderground,IVICTORI61,135,25/12/2022,34.94,300
+cws,wunderground,IVICTORI61,135,26/12/2022,34.44,300
+cws,wunderground,IVICTORI61,135,27/12/2022,37.44,300
+cws,wunderground,IVICTORI61,135,28/12/2022,27.5,300
+cws,wunderground,IVICTORI61,135,29/12/2022,17.83,300
+cws,wunderground,IVICTORI61,135,30/12/2022,28.89,300
+cws,wunderground,IVICTORI61,135,31/12/2022,28.78,300
+cws,wunderground,IVICTORI61,135,1/01/2023,35.33,300
+cws,wunderground,IVICTORI61,135,2/01/2023,32.89,300
+cws,wunderground,IVICTORI61,135,3/01/2023,21.56,300
+cws,wunderground,IVICTORI61,135,4/01/2023,17.39,300
+cws,wunderground,IVICTORI61,135,5/01/2023,24.28,300
+cws,wunderground,IVICTORI61,135,6/01/2023,26.33,300
+cws,wunderground,IVICTORI61,135,7/01/2023,30.17,300
+cws,wunderground,IVICTORI61,135,8/01/2023,34.11,300
+cws,wunderground,IVICTORI61,135,9/01/2023,30.56,300
+cws,wunderground,IVICTORI61,135,10/01/2023,25.61,300
+cws,wunderground,IVICTORI61,135,11/01/2023,36.22,300
+cws,wunderground,IVICTORI61,135,12/01/2023,28.44,300
+cws,wunderground,IVICTORI61,135,13/01/2023,28.61,300
+cws,wunderground,IVICTORI61,135,14/01/2023,37.83,300
+cws,wunderground,IVICTORI61,135,15/01/2023,25.56,300
+cws,wunderground,IVICTORI61,135,16/01/2023,29.89,300
+cws,wunderground,IVICTORI61,135,17/01/2023,37.78,300
+cws,wunderground,IVICTORI61,135,18/01/2023,23.28,300
+cws,wunderground,IVICTORI61,135,19/01/2023,19.83,300
+cws,wunderground,IVICTORI61,135,20/01/2023,24.39,300
+cws,wunderground,IVICTORI61,135,21/01/2023,27.5,300
+cws,wunderground,IVICTORI61,135,22/01/2023,26.83,300
+cws,wunderground,IVICTORI61,135,23/01/2023,30.5,300
+cws,wunderground,IVICTORI61,135,24/01/2023,27.61,300
+cws,wunderground,IVICTORI61,135,25/01/2023,33.06,300
+cws,wunderground,IVICTORI61,135,26/01/2023,24.61,300
+cws,wunderground,IVICTORI61,135,27/01/2023,30.56,300
+cws,wunderground,IVICTORI61,135,28/01/2023,35.39,300
+cws,wunderground,IVICTORI61,135,29/01/2023,23.94,300
+cws,wunderground,IVICTORI61,135,30/01/2023,22.83,300
+cws,wunderground,IVICTORI61,135,31/01/2023,25.56,300
+cws,wunderground,IVICTORI61,135,1/02/2023,22.22,300
+cws,wunderground,IVICTORI61,135,2/02/2023,21.67,300
+cws,wunderground,IVICTORI61,135,3/02/2023,19.11,300
+cws,wunderground,IVICTORI61,135,4/02/2023,20.83,300
+cws,wunderground,IVICTORI61,135,5/02/2023,20.22,300
+cws,wunderground,IVICTORI61,135,6/02/2023,22.22,300
+cws,wunderground,IVICTORI61,135,7/02/2023,24.17,300
+cws,wunderground,IVICTORI61,135,8/02/2023,24.72,300
+cws,wunderground,IVICTORI61,135,9/02/2023,30.78,300
+cws,wunderground,IVICTORI61,135,10/02/2023,31.61,300
+cws,wunderground,IVICTORI61,135,11/02/2023,32.06,300
+cws,wunderground,IVICTORI61,135,12/02/2023,21.78,300
+cws,wunderground,IVICTORI61,135,13/02/2023,20.22,300
+cws,wunderground,IVICTORI61,135,14/02/2023,25.56,300
+cws,wunderground,IVICTORI61,135,15/02/2023,33.39,300
+cws,wunderground,IVICTORI61,135,16/02/2023,38.06,300
+cws,wunderground,IVICTORI61,135,17/02/2023,41.17,300
+cws,wunderground,IVICTORI61,135,18/02/2023,26.11,300
+cws,wunderground,IVICTORI61,135,19/02/2023,28.83,300
+cws,wunderground,IVICTORI61,135,20/02/2023,29.17,300
+cws,wunderground,IVICTORI61,135,21/02/2023,23.94,300
+cws,wunderground,IVICTORI61,135,22/02/2023,30.67,300
+cws,wunderground,IVICTORI61,135,23/02/2023,32.06,300
+cws,wunderground,IVICTORI61,135,24/02/2023,32.72,300
+cws,wunderground,IVICTORI61,135,25/02/2023,26.33,300
+cws,wunderground,IVICTORI61,135,26/02/2023,25.5,300
+cws,wunderground,IVICTORI61,135,27/02/2023,20.06,300
+cws,wunderground,IVICTORI61,135,28/02/2023,18.72,300
+cws,wunderground,IMELBO2405,161,1/12/2022,20.17,600
+cws,wunderground,IMELBO2405,161,2/12/2022,24.72,600
+cws,wunderground,IMELBO2405,161,3/12/2022,32.44,600
+cws,wunderground,IMELBO2405,161,4/12/2022,35.72,600
+cws,wunderground,IMELBO2405,161,5/12/2022,18.7,600
+cws,wunderground,IMELBO2405,161,6/12/2022,22,600
+cws,wunderground,IMELBO2405,161,7/12/2022,20,600
+cws,wunderground,IMELBO2405,161,8/12/2022,16.78,600
+cws,wunderground,IMELBO2405,161,9/12/2022,18.11,600
+cws,wunderground,IMELBO2405,161,10/12/2022,25.72,600
+cws,wunderground,IMELBO2405,161,11/12/2022,29.17,600
+cws,wunderground,IMELBO2405,161,12/12/2022,17.5,600
+cws,wunderground,IMELBO2405,161,13/12/2022,17,600
+cws,wunderground,IMELBO2405,161,14/12/2022,17.06,600
+cws,wunderground,IMELBO2405,161,15/12/2022,18.61,600
+cws,wunderground,IMELBO2405,161,16/12/2022,20.61,600
+cws,wunderground,IMELBO2405,161,17/12/2022,22.39,600
+cws,wunderground,IMELBO2405,161,18/12/2022,23.33,600
+cws,wunderground,IMELBO2405,161,19/12/2022,26.39,600
+cws,wunderground,IMELBO2405,161,20/12/2022,26.5,600
+cws,wunderground,IMELBO2405,161,21/12/2022,27.61,600
+cws,wunderground,IMELBO2405,161,22/12/2022,25.61,600
+cws,wunderground,IMELBO2405,161,23/12/2022,25.61,600
+cws,wunderground,IMELBO2405,161,24/12/2022,25.11,600
+cws,wunderground,IMELBO2405,161,25/12/2022,31.72,600
+cws,wunderground,IMELBO2405,161,26/12/2022,29.33,600
+cws,wunderground,IMELBO2405,161,27/12/2022,38.39,600
+cws,wunderground,IMELBO2405,161,28/12/2022,29.61,600
+cws,wunderground,IMELBO2405,161,29/12/2022,19.83,600
+cws,wunderground,IMELBO2405,161,30/12/2022,27.56,600
+cws,wunderground,IMELBO2405,161,31/12/2022,29.17,600
+cws,wunderground,IMELBO2405,161,1/01/2023,37.83,600
+bom,bom,Essendon Airport,200,1/12/2022,19.3,200
+bom,bom,Essendon Airport,200,2/12/2022,23.9,200
+bom,bom,Essendon Airport,200,3/12/2022,31.2,200
+bom,bom,Essendon Airport,200,4/12/2022,34.1,200
+bom,bom,Essendon Airport,200,5/12/2022,19,200
+bom,bom,Essendon Airport,200,6/12/2022,20.7,200
+bom,bom,Essendon Airport,200,7/12/2022,20.3,200
+bom,bom,Essendon Airport,200,8/12/2022,16.8,200
+bom,bom,Essendon Airport,200,9/12/2022,18.3,200
+bom,bom,Essendon Airport,200,10/12/2022,26.5,200
+bom,bom,Essendon Airport,200,11/12/2022,28.6,200
+bom,bom,Essendon Airport,200,12/12/2022,17.8,200
+bom,bom,Essendon Airport,200,13/12/2022,17.7,200
+bom,bom,Essendon Airport,200,14/12/2022,16.3,200
+bom,bom,Essendon Airport,200,15/12/2022,17.4,200
+bom,bom,Essendon Airport,200,16/12/2022,19.7,200
+bom,bom,Essendon Airport,200,17/12/2022,22.4,200
+bom,bom,Essendon Airport,200,18/12/2022,24,200
+bom,bom,Essendon Airport,200,19/12/2022,25.6,200
+bom,bom,Essendon Airport,200,20/12/2022,27.6,200
+bom,bom,Essendon Airport,200,21/12/2022,29.3,200
+bom,bom,Essendon Airport,200,22/12/2022,25.2,200
+bom,bom,Essendon Airport,200,23/12/2022,24.1,200
+bom,bom,Essendon Airport,200,24/12/2022,25,200
+bom,bom,Essendon Airport,200,25/12/2022,32.6,200
+bom,bom,Essendon Airport,200,26/12/2022,31.4,200
+bom,bom,Essendon Airport,200,27/12/2022,37.5,200
+bom,bom,Essendon Airport,200,28/12/2022,26.3,200
+bom,bom,Essendon Airport,200,29/12/2022,19.3,200
+bom,bom,Essendon Airport,200,30/12/2022,27.3,200
+bom,bom,Essendon Airport,200,31/12/2022,30.1,200
+bom,bom,Laverton RAAF,600,1/12/2022,18.8,600
+bom,bom,Laverton RAAF,600,2/12/2022,22.7,600
+bom,bom,Laverton RAAF,600,3/12/2022,30.5,600
+bom,bom,Laverton RAAF,600,4/12/2022,35.1,600
+bom,bom,Laverton RAAF,600,5/12/2022,18.5,600
+bom,bom,Laverton RAAF,600,6/12/2022,20.1,600
+bom,bom,Laverton RAAF,600,7/12/2022,20,600
+bom,bom,Laverton RAAF,600,8/12/2022,16.6,600
+bom,bom,Laverton RAAF,600,9/12/2022,17.3,600
+bom,bom,Laverton RAAF,600,10/12/2022,24.1,600
+bom,bom,Laverton RAAF,600,11/12/2022,29.5,600
+bom,bom,Laverton RAAF,600,12/12/2022,17.7,600
+bom,bom,Laverton RAAF,600,13/12/2022,17.8,600
+bom,bom,Laverton RAAF,600,14/12/2022,16.6,600
+bom,bom,Laverton RAAF,600,15/12/2022,17.6,600
+bom,bom,Laverton RAAF,600,16/12/2022,19.5,600
+bom,bom,Laverton RAAF,600,17/12/2022,20.9,600
+bom,bom,Laverton RAAF,600,18/12/2022,22,600
+bom,bom,Laverton RAAF,600,19/12/2022,24.5,600
+bom,bom,Laverton RAAF,600,20/12/2022,25.5,600
+bom,bom,Laverton RAAF,600,21/12/2022,27,600
+bom,bom,Laverton RAAF,600,22/12/2022,26,600
+bom,bom,Laverton RAAF,600,23/12/2022,24.1,600
+bom,bom,Laverton RAAF,600,24/12/2022,23.3,600
+bom,bom,Laverton RAAF,600,25/12/2022,29.8,600
+bom,bom,Laverton RAAF,600,26/12/2022,27.6,600
+bom,bom,Laverton RAAF,600,27/12/2022,38.4,600
+bom,bom,Laverton RAAF,600,28/12/2022,26.9,600
+bom,bom,Laverton RAAF,600,29/12/2022,19.9,600
+bom,bom,Laverton RAAF,600,30/12/2022,26.7,600
+bom,bom,Laverton RAAF,600,31/12/2022,28.1,600
+bom,bom,Melbourne Airport,400,1/12/2022,18.9,400
+bom,bom,Melbourne Airport,400,2/12/2022,24.3,400
+bom,bom,Melbourne Airport,400,3/12/2022,30.7,400
+bom,bom,Melbourne Airport,400,4/12/2022,33.8,400
+bom,bom,Melbourne Airport,400,5/12/2022,18.8,400
+bom,bom,Melbourne Airport,400,6/12/2022,20.7,400
+bom,bom,Melbourne Airport,400,7/12/2022,20.2,400
+bom,bom,Melbourne Airport,400,8/12/2022,16.3,400
+bom,bom,Melbourne Airport,400,9/12/2022,17.2,400
+bom,bom,Melbourne Airport,400,10/12/2022,26.7,400
+bom,bom,Melbourne Airport,400,11/12/2022,28.6,400
+bom,bom,Melbourne Airport,400,12/12/2022,17.1,400
+bom,bom,Melbourne Airport,400,13/12/2022,18.4,400
+bom,bom,Melbourne Airport,400,14/12/2022,16.1,400
+bom,bom,Melbourne Airport,400,15/12/2022,16.5,400
+bom,bom,Melbourne Airport,400,16/12/2022,19.1,400
+bom,bom,Melbourne Airport,400,17/12/2022,21.9,400
+bom,bom,Melbourne Airport,400,18/12/2022,23,400
+bom,bom,Melbourne Airport,400,19/12/2022,24.8,400
+bom,bom,Melbourne Airport,400,20/12/2022,27.4,400
+bom,bom,Melbourne Airport,400,21/12/2022,28.6,400
+bom,bom,Melbourne Airport,400,22/12/2022,25.6,400
+bom,bom,Melbourne Airport,400,23/12/2022,24.2,400
+bom,bom,Melbourne Airport,400,24/12/2022,25,400
+bom,bom,Melbourne Airport,400,25/12/2022,32.2,400
+bom,bom,Melbourne Airport,400,26/12/2022,32.8,400
+bom,bom,Melbourne Airport,400,27/12/2022,36.7,400
+bom,bom,Melbourne Airport,400,28/12/2022,26.1,400
+bom,bom,Melbourne Airport,400,29/12/2022,18.6,400
+bom,bom,Melbourne Airport,400,30/12/2022,28.4,400
+bom,bom,Melbourne Airport,400,31/12/2022,29.6,400
+bom,bom,Melbourne Olympic Park,500,1/12/2022,18.8,500
+bom,bom,Melbourne Olympic Park,500,2/12/2022,21.4,500
+bom,bom,Melbourne Olympic Park,500,3/12/2022,31,500
+bom,bom,Melbourne Olympic Park,500,4/12/2022,34.5,500
+bom,bom,Melbourne Olympic Park,500,5/12/2022,18.1,500
+bom,bom,Melbourne Olympic Park,500,6/12/2022,20,500
+bom,bom,Melbourne Olympic Park,500,7/12/2022,19.3,500
+bom,bom,Melbourne Olympic Park,500,8/12/2022,16,500
+bom,bom,Melbourne Olympic Park,500,9/12/2022,17.6,500
+bom,bom,Melbourne Olympic Park,500,10/12/2022,25.9,500
+bom,bom,Melbourne Olympic Park,500,11/12/2022,28.6,500
+bom,bom,Melbourne Olympic Park,500,12/12/2022,17.3,500
+bom,bom,Melbourne Olympic Park,500,13/12/2022,17.9,500
+bom,bom,Melbourne Olympic Park,500,14/12/2022,15.8,500
+bom,bom,Melbourne Olympic Park,500,15/12/2022,16.6,500
+bom,bom,Melbourne Olympic Park,500,16/12/2022,20.3,500
+bom,bom,Melbourne Olympic Park,500,17/12/2022,22.3,500
+bom,bom,Melbourne Olympic Park,500,18/12/2022,23.7,500
+bom,bom,Melbourne Olympic Park,500,19/12/2022,26,500
+bom,bom,Melbourne Olympic Park,500,20/12/2022,27.3,500
+bom,bom,Melbourne Olympic Park,500,21/12/2022,29.4,500
+bom,bom,Melbourne Olympic Park,500,22/12/2022,25.2,500
+bom,bom,Melbourne Olympic Park,500,23/12/2022,23.1,500
+bom,bom,Melbourne Olympic Park,500,24/12/2022,23.5,500
+bom,bom,Melbourne Olympic Park,500,25/12/2022,31.9,500
+bom,bom,Melbourne Olympic Park,500,26/12/2022,27.5,500
+bom,bom,Melbourne Olympic Park,500,27/12/2022,37.3,500
+bom,bom,Melbourne Olympic Park,500,28/12/2022,27.6,500
+bom,bom,Melbourne Olympic Park,500,29/12/2022,19.3,500
+bom,bom,Melbourne Olympic Park,500,30/12/2022,26.2,500
+bom,bom,Melbourne Olympic Park,500,31/12/2022,30.3,500
+bom,bom,Viewbank,300,1/12/2022,20.4,300
+bom,bom,Viewbank,300,2/12/2022,25.8,300
+bom,bom,Viewbank,300,3/12/2022,30.7,300
+bom,bom,Viewbank,300,4/12/2022,34.1,300
+bom,bom,Viewbank,300,5/12/2022,17.4,300
+bom,bom,Viewbank,300,6/12/2022,22.1,300
+bom,bom,Viewbank,300,7/12/2022,21.4,300
+bom,bom,Viewbank,300,8/12/2022,16.8,300
+bom,bom,Viewbank,300,9/12/2022,18.9,300
+bom,bom,Viewbank,300,10/12/2022,26.4,300
+bom,bom,Viewbank,300,11/12/2022,28.7,300
+bom,bom,Viewbank,300,12/12/2022,17.3,300
+bom,bom,Viewbank,300,13/12/2022,17.6,300
+bom,bom,Viewbank,300,14/12/2022,16.5,300
+bom,bom,Viewbank,300,15/12/2022,17.3,300
+bom,bom,Viewbank,300,16/12/2022,20.6,300
+bom,bom,Viewbank,300,17/12/2022,22.4,300
+bom,bom,Viewbank,300,18/12/2022,23.8,300
+bom,bom,Viewbank,300,19/12/2022,26.5,300
+bom,bom,Viewbank,300,20/12/2022,27.9,300
+bom,bom,Viewbank,300,21/12/2022,29.3,300
+bom,bom,Viewbank,300,22/12/2022,26.6,300
+bom,bom,Viewbank,300,23/12/2022,25,300
+bom,bom,Viewbank,300,24/12/2022,26.1,300
+bom,bom,Viewbank,300,25/12/2022,34.2,300
+bom,bom,Viewbank,300,26/12/2022,34.4,300
+bom,bom,Viewbank,300,27/12/2022,37.4,300
+bom,bom,Viewbank,300,28/12/2022,27.1,300
+bom,bom,Viewbank,300,29/12/2022,19.5,300
+bom,bom,Viewbank,300,30/12/2022,29.9,300
+bom,bom,Viewbank,300,31/12/2022,31.3,300
+bom,bom,Essendon Airport,200,1/01/2023,36.5,200
+bom,bom,Essendon Airport,200,2/01/2023,33.1,200
+bom,bom,Essendon Airport,200,3/01/2023,22.5,200
+bom,bom,Essendon Airport,200,4/01/2023,18.3,200
+bom,bom,Essendon Airport,200,5/01/2023,22.6,200
+bom,bom,Essendon Airport,200,6/01/2023,26.6,200
+bom,bom,Essendon Airport,200,7/01/2023,31.2,200
+bom,bom,Essendon Airport,200,8/01/2023,32.6,200
+bom,bom,Essendon Airport,200,9/01/2023,28.4,200
+bom,bom,Essendon Airport,200,10/01/2023,24.4,200
+bom,bom,Essendon Airport,200,11/01/2023,33,200
+bom,bom,Essendon Airport,200,12/01/2023,26.3,200
+bom,bom,Essendon Airport,200,13/01/2023,26.9,200
+bom,bom,Essendon Airport,200,14/01/2023,38.2,200
+bom,bom,Essendon Airport,200,15/01/2023,20.9,200
+bom,bom,Essendon Airport,200,16/01/2023,28.5,200
+bom,bom,Essendon Airport,200,17/01/2023,37.8,200
+bom,bom,Essendon Airport,200,18/01/2023,19,200
+bom,bom,Essendon Airport,200,19/01/2023,19.6,200
+bom,bom,Essendon Airport,200,20/01/2023,23,200
+bom,bom,Essendon Airport,200,21/01/2023,25.4,200
+bom,bom,Essendon Airport,200,22/01/2023,25.4,200
+bom,bom,Essendon Airport,200,23/01/2023,28.2,200
+bom,bom,Essendon Airport,200,24/01/2023,28.8,200
+bom,bom,Essendon Airport,200,25/01/2023,31.6,200
+bom,bom,Essendon Airport,200,26/01/2023,23.4,200
+bom,bom,Essendon Airport,200,27/01/2023,27.8,200
+bom,bom,Essendon Airport,200,28/01/2023,35,200
+bom,bom,Essendon Airport,200,29/01/2023,23.6,200
+bom,bom,Essendon Airport,200,30/01/2023,21.4,200
+bom,bom,Essendon Airport,200,31/01/2023,23.3,200
+bom,bom,Essendon Airport,200,1/02/2023,21.8,200
+bom,bom,Essendon Airport,200,2/02/2023,21.9,200
+bom,bom,Essendon Airport,200,3/02/2023,19.1,200
+bom,bom,Essendon Airport,200,4/02/2023,23,200
+bom,bom,Essendon Airport,200,5/02/2023,20.1,200
+bom,bom,Essendon Airport,200,6/02/2023,21.5,200
+bom,bom,Essendon Airport,200,7/02/2023,22.1,200
+bom,bom,Essendon Airport,200,8/02/2023,23.1,200
+bom,bom,Essendon Airport,200,9/02/2023,28.5,200
+bom,bom,Essendon Airport,200,10/02/2023,27,200
+bom,bom,Essendon Airport,200,11/02/2023,29.7,200
+bom,bom,Essendon Airport,200,12/02/2023,21.7,200
+bom,bom,Essendon Airport,200,13/02/2023,21.5,200
+bom,bom,Essendon Airport,200,14/02/2023,23.1,200
+bom,bom,Essendon Airport,200,15/02/2023,33.8,200
+bom,bom,Essendon Airport,200,16/02/2023,37.6,200
+bom,bom,Essendon Airport,200,17/02/2023,41.3,200
+bom,bom,Essendon Airport,200,18/02/2023,24.4,200
+bom,bom,Essendon Airport,200,19/02/2023,28.8,200
+bom,bom,Essendon Airport,200,20/02/2023,26.3,200
+bom,bom,Essendon Airport,200,21/02/2023,22.1,200
+bom,bom,Essendon Airport,200,22/02/2023,30.6,200
+bom,bom,Essendon Airport,200,23/02/2023,32.4,200
+bom,bom,Essendon Airport,200,24/02/2023,33,200
+bom,bom,Essendon Airport,200,25/02/2023,27.3,200
+bom,bom,Essendon Airport,200,26/02/2023,26.3,200
+bom,bom,Essendon Airport,200,27/02/2023,20.7,200
+bom,bom,Essendon Airport,200,28/02/2023,16.8,200
+bom,bom,Laverton RAAF,600,1/01/2023,37.3,600
+bom,bom,Laverton RAAF,600,2/01/2023,33.9,600
+bom,bom,Laverton RAAF,600,3/01/2023,21.7,600
+bom,bom,Laverton RAAF,600,4/01/2023,18.5,600
+bom,bom,Laverton RAAF,600,5/01/2023,22,600
+bom,bom,Laverton RAAF,600,6/01/2023,24.6,600
+bom,bom,Laverton RAAF,600,7/01/2023,29.2,600
+bom,bom,Laverton RAAF,600,8/01/2023,31,600
+bom,bom,Laverton RAAF,600,9/01/2023,27.9,600
+bom,bom,Laverton RAAF,600,10/01/2023,23.4,600
+bom,bom,Laverton RAAF,600,11/01/2023,30.2,600
+bom,bom,Laverton RAAF,600,12/01/2023,25.6,600
+bom,bom,Laverton RAAF,600,13/01/2023,26.7,600
+bom,bom,Laverton RAAF,600,14/01/2023,38.5,600
+bom,bom,Laverton RAAF,600,15/01/2023,20.5,600
+bom,bom,Laverton RAAF,600,16/01/2023,28.2,600
+bom,bom,Laverton RAAF,600,17/01/2023,38.5,600
+bom,bom,Laverton RAAF,600,18/01/2023,19.2,600
+bom,bom,Laverton RAAF,600,19/01/2023,19.2,600
+bom,bom,Laverton RAAF,600,20/01/2023,22.5,600
+bom,bom,Laverton RAAF,600,21/01/2023,24.5,600
+bom,bom,Laverton RAAF,600,22/01/2023,25.4,600
+bom,bom,Laverton RAAF,600,23/01/2023,26.6,600
+bom,bom,Laverton RAAF,600,24/01/2023,29.4,600
+bom,bom,Laverton RAAF,600,25/01/2023,30.8,600
+bom,bom,Laverton RAAF,600,26/01/2023,22.6,600
+bom,bom,Laverton RAAF,600,27/01/2023,26.9,600
+bom,bom,Laverton RAAF,600,28/01/2023,35.7,600
+bom,bom,Laverton RAAF,600,29/01/2023,22.8,600
+bom,bom,Laverton RAAF,600,30/01/2023,22.3,600
+bom,bom,Laverton RAAF,600,31/01/2023,23.8,600
+bom,bom,Laverton RAAF,600,1/02/2023,21.6,600
+bom,bom,Laverton RAAF,600,2/02/2023,22.9,600
+bom,bom,Laverton RAAF,600,3/02/2023,19.6,600
+bom,bom,Laverton RAAF,600,4/02/2023,22.6,600
+bom,bom,Laverton RAAF,600,5/02/2023,20.4,600
+bom,bom,Laverton RAAF,600,6/02/2023,21.4,600
+bom,bom,Laverton RAAF,600,7/02/2023,21.7,600
+bom,bom,Laverton RAAF,600,8/02/2023,22.7,600
+bom,bom,Laverton RAAF,600,9/02/2023,27.3,600
+bom,bom,Laverton RAAF,600,10/02/2023,25.7,600
+bom,bom,Laverton RAAF,600,11/02/2023,27.8,600
+bom,bom,Laverton RAAF,600,12/02/2023,21.4,600
+bom,bom,Laverton RAAF,600,13/02/2023,21.4,600
+bom,bom,Laverton RAAF,600,14/02/2023,22.5,600
+bom,bom,Laverton RAAF,600,15/02/2023,33.5,600
+bom,bom,Laverton RAAF,600,16/02/2023,38.6,600
+bom,bom,Laverton RAAF,600,17/02/2023,42,600
+bom,bom,Laverton RAAF,600,18/02/2023,23,600
+bom,bom,Laverton RAAF,600,19/02/2023,26.4,600
+bom,bom,Laverton RAAF,600,20/02/2023,25.5,600
+bom,bom,Laverton RAAF,600,21/02/2023,21.4,600
+bom,bom,Laverton RAAF,600,22/02/2023,28.7,600
+bom,bom,Laverton RAAF,600,23/02/2023,32.5,600
+bom,bom,Laverton RAAF,600,24/02/2023,33.6,600
+bom,bom,Laverton RAAF,600,25/02/2023,26.1,600
+bom,bom,Laverton RAAF,600,26/02/2023,24.4,600
+bom,bom,Laverton RAAF,600,27/02/2023,21.7,600
+bom,bom,Laverton RAAF,600,28/02/2023,18.3,600
+bom,bom,Melbourne Airport,400,1/01/2023,35.1,400
+bom,bom,Melbourne Airport,400,2/01/2023,32,400
+bom,bom,Melbourne Airport,400,3/01/2023,21.2,400
+bom,bom,Melbourne Airport,400,4/01/2023,17.9,400
+bom,bom,Melbourne Airport,400,5/01/2023,21.9,400
+bom,bom,Melbourne Airport,400,6/01/2023,25.5,400
+bom,bom,Melbourne Airport,400,7/01/2023,30.2,400
+bom,bom,Melbourne Airport,400,8/01/2023,31.8,400
+bom,bom,Melbourne Airport,400,9/01/2023,28.6,400
+bom,bom,Melbourne Airport,400,10/01/2023,24,400
+bom,bom,Melbourne Airport,400,11/01/2023,33.5,400
+bom,bom,Melbourne Airport,400,12/01/2023,26.7,400
+bom,bom,Melbourne Airport,400,13/01/2023,27,400
+bom,bom,Melbourne Airport,400,14/01/2023,37.4,400
+bom,bom,Melbourne Airport,400,15/01/2023,20.2,400
+bom,bom,Melbourne Airport,400,16/01/2023,27.7,400
+bom,bom,Melbourne Airport,400,17/01/2023,37,400
+bom,bom,Melbourne Airport,400,18/01/2023,18.6,400
+bom,bom,Melbourne Airport,400,19/01/2023,18.9,400
+bom,bom,Melbourne Airport,400,20/01/2023,22.9,400
+bom,bom,Melbourne Airport,400,21/01/2023,25.9,400
+bom,bom,Melbourne Airport,400,22/01/2023,25.2,400
+bom,bom,Melbourne Airport,400,23/01/2023,28.3,400
+bom,bom,Melbourne Airport,400,24/01/2023,28.2,400
+bom,bom,Melbourne Airport,400,25/01/2023,32.4,400
+bom,bom,Melbourne Airport,400,26/01/2023,23.3,400
+bom,bom,Melbourne Airport,400,27/01/2023,28.9,400
+bom,bom,Melbourne Airport,400,28/01/2023,34.9,400
+bom,bom,Melbourne Airport,400,29/01/2023,23.9,400
+bom,bom,Melbourne Airport,400,30/01/2023,21.9,400
+bom,bom,Melbourne Airport,400,31/01/2023,23.6,400
+bom,bom,Melbourne Airport,400,1/02/2023,21.1,400
+bom,bom,Melbourne Airport,400,2/02/2023,22.6,400
+bom,bom,Melbourne Airport,400,3/02/2023,17.8,400
+bom,bom,Melbourne Airport,400,4/02/2023,22,400
+bom,bom,Melbourne Airport,400,5/02/2023,20.3,400
+bom,bom,Melbourne Airport,400,6/02/2023,22.2,400
+bom,bom,Melbourne Airport,400,7/02/2023,22.3,400
+bom,bom,Melbourne Airport,400,8/02/2023,23.5,400
+bom,bom,Melbourne Airport,400,9/02/2023,28.9,400
+bom,bom,Melbourne Airport,400,10/02/2023,28.2,400
+bom,bom,Melbourne Airport,400,11/02/2023,29.5,400
+bom,bom,Melbourne Airport,400,12/02/2023,21.5,400
+bom,bom,Melbourne Airport,400,13/02/2023,21.4,400
+bom,bom,Melbourne Airport,400,14/02/2023,23.1,400
+bom,bom,Melbourne Airport,400,15/02/2023,33.5,400
+bom,bom,Melbourne Airport,400,16/02/2023,37.5,400
+bom,bom,Melbourne Airport,400,17/02/2023,41.3,400
+bom,bom,Melbourne Airport,400,18/02/2023,24.6,400
+bom,bom,Melbourne Airport,400,19/02/2023,29.1,400
+bom,bom,Melbourne Airport,400,20/02/2023,27.2,400
+bom,bom,Melbourne Airport,400,21/02/2023,21.6,400
+bom,bom,Melbourne Airport,400,22/02/2023,30.3,400
+bom,bom,Melbourne Airport,400,23/02/2023,32.1,400
+bom,bom,Melbourne Airport,400,24/02/2023,32.9,400
+bom,bom,Melbourne Airport,400,25/02/2023,27.3,400
+bom,bom,Melbourne Airport,400,26/02/2023,25.9,400
+bom,bom,Melbourne Airport,400,27/02/2023,20.6,400
+bom,bom,Melbourne Airport,400,28/02/2023,16.6,400
+bom,bom,Melbourne Olympic Park,500,1/01/2023,35.9,500
+bom,bom,Melbourne Olympic Park,500,2/01/2023,32,500
+bom,bom,Melbourne Olympic Park,500,3/01/2023,21.1,500
+bom,bom,Melbourne Olympic Park,500,4/01/2023,18.7,500
+bom,bom,Melbourne Olympic Park,500,5/01/2023,21.6,500
+bom,bom,Melbourne Olympic Park,500,6/01/2023,25.6,500
+bom,bom,Melbourne Olympic Park,500,7/01/2023,30.2,500
+bom,bom,Melbourne Olympic Park,500,8/01/2023,31.9,500
+bom,bom,Melbourne Olympic Park,500,9/01/2023,26.2,500
+bom,bom,Melbourne Olympic Park,500,10/01/2023,21.6,500
+bom,bom,Melbourne Olympic Park,500,11/01/2023,29.9,500
+bom,bom,Melbourne Olympic Park,500,12/01/2023,24,500
+bom,bom,Melbourne Olympic Park,500,13/01/2023,24.2,500
+bom,bom,Melbourne Olympic Park,500,14/01/2023,37.6,500
+bom,bom,Melbourne Olympic Park,500,15/01/2023,20.6,500
+bom,bom,Melbourne Olympic Park,500,16/01/2023,27,500
+bom,bom,Melbourne Olympic Park,500,17/01/2023,37.2,500
+bom,bom,Melbourne Olympic Park,500,18/01/2023,19.9,500
+bom,bom,Melbourne Olympic Park,500,19/01/2023,19.3,500
+bom,bom,Melbourne Olympic Park,500,20/01/2023,21,500
+bom,bom,Melbourne Olympic Park,500,21/01/2023,23,500
+bom,bom,Melbourne Olympic Park,500,22/01/2023,23.4,500
+bom,bom,Melbourne Olympic Park,500,23/01/2023,28,500
+bom,bom,Melbourne Olympic Park,500,24/01/2023,28.6,500
+bom,bom,Melbourne Olympic Park,500,25/01/2023,30,500
+bom,bom,Melbourne Olympic Park,500,26/01/2023,21.6,500
+bom,bom,Melbourne Olympic Park,500,27/01/2023,26.8,500
+bom,bom,Melbourne Olympic Park,500,28/01/2023,34.2,500
+bom,bom,Melbourne Olympic Park,500,29/01/2023,23.8,500
+bom,bom,Melbourne Olympic Park,500,30/01/2023,21.7,500
+bom,bom,Melbourne Olympic Park,500,31/01/2023,22.2,500
+bom,bom,Melbourne Olympic Park,500,1/02/2023,21,500
+bom,bom,Melbourne Olympic Park,500,2/02/2023,21.3,500
+bom,bom,Melbourne Olympic Park,500,3/02/2023,18.8,500
+bom,bom,Melbourne Olympic Park,500,4/02/2023,20.7,500
+bom,bom,Melbourne Olympic Park,500,5/02/2023,19.8,500
+bom,bom,Melbourne Olympic Park,500,6/02/2023,20.9,500
+bom,bom,Melbourne Olympic Park,500,7/02/2023,20.4,500
+bom,bom,Melbourne Olympic Park,500,8/02/2023,22.2,500
+bom,bom,Melbourne Olympic Park,500,9/02/2023,26.4,500
+bom,bom,Melbourne Olympic Park,500,10/02/2023,26.7,500
+bom,bom,Melbourne Olympic Park,500,11/02/2023,25.7,500
+bom,bom,Melbourne Olympic Park,500,12/02/2023,20.7,500
+bom,bom,Melbourne Olympic Park,500,13/02/2023,20.9,500
+bom,bom,Melbourne Olympic Park,500,14/02/2023,22.2,500
+bom,bom,Melbourne Olympic Park,500,15/02/2023,32.4,500
+bom,bom,Melbourne Olympic Park,500,16/02/2023,37.2,500
+bom,bom,Melbourne Olympic Park,500,17/02/2023,40.5,500
+bom,bom,Melbourne Olympic Park,500,18/02/2023,24.9,500
+bom,bom,Melbourne Olympic Park,500,19/02/2023,27.9,500
+bom,bom,Melbourne Olympic Park,500,20/02/2023,24,500
+bom,bom,Melbourne Olympic Park,500,21/02/2023,22.2,500
+bom,bom,Melbourne Olympic Park,500,22/02/2023,30.6,500
+bom,bom,Melbourne Olympic Park,500,23/02/2023,32.4,500
+bom,bom,Melbourne Olympic Park,500,24/02/2023,32.3,500
+bom,bom,Melbourne Olympic Park,500,25/02/2023,26.7,500
+bom,bom,Melbourne Olympic Park,500,26/02/2023,23.4,500
+bom,bom,Melbourne Olympic Park,500,27/02/2023,20.2,500
+bom,bom,Melbourne Olympic Park,500,28/02/2023,17.6,500
+bom,bom,Viewbank,300,1/01/2023,35.8,300
+bom,bom,Viewbank,300,2/01/2023,32.4,300
+bom,bom,Viewbank,300,3/01/2023,22.6,300
+bom,bom,Viewbank,300,4/01/2023,18,300
+bom,bom,Viewbank,300,5/01/2023,25.2,300
+bom,bom,Viewbank,300,6/01/2023,26.5,300
+bom,bom,Viewbank,300,7/01/2023,31.5,300
+bom,bom,Viewbank,300,8/01/2023,33.2,300
+bom,bom,Viewbank,300,9/01/2023,28.4,300
+bom,bom,Viewbank,300,10/01/2023,25.5,300
+bom,bom,Viewbank,300,11/01/2023,35.2,300
+bom,bom,Viewbank,300,12/01/2023,27.2,300
+bom,bom,Viewbank,300,13/01/2023,28,300
+bom,bom,Viewbank,300,14/01/2023,37.8,300
+bom,bom,Viewbank,300,15/01/2023,23,300
+bom,bom,Viewbank,300,16/01/2023,30.4,300
+bom,bom,Viewbank,300,17/01/2023,38.3,300
+bom,bom,Viewbank,300,18/01/2023,19.8,300
+bom,bom,Viewbank,300,19/01/2023,19.9,300
+bom,bom,Viewbank,300,20/01/2023,23.9,300
+bom,bom,Viewbank,300,21/01/2023,27,300
+bom,bom,Viewbank,300,22/01/2023,26.8,300
+bom,bom,Viewbank,300,23/01/2023,29.6,300
+bom,bom,Viewbank,300,24/01/2023,28.5,300
+bom,bom,Viewbank,300,25/01/2023,32.3,300
+bom,bom,Viewbank,300,26/01/2023,24.2,300
+bom,bom,Viewbank,300,27/01/2023,31.3,300
+bom,bom,Viewbank,300,28/01/2023,34.9,300
+bom,bom,Viewbank,300,29/01/2023,23.9,300
+bom,bom,Viewbank,300,30/01/2023,22.3,300
+bom,bom,Viewbank,300,31/01/2023,24.5,300
+bom,bom,Viewbank,300,1/02/2023,22.6,300
+bom,bom,Viewbank,300,2/02/2023,21.6,300
+bom,bom,Viewbank,300,3/02/2023,19.4,300
+bom,bom,Viewbank,300,4/02/2023,21.2,300
+bom,bom,Viewbank,300,5/02/2023,20.2,300
+bom,bom,Viewbank,300,6/02/2023,22.1,300
+bom,bom,Viewbank,300,7/02/2023,23.5,300
+bom,bom,Viewbank,300,8/02/2023,25,300
+bom,bom,Viewbank,300,9/02/2023,30.1,300
+bom,bom,Viewbank,300,10/02/2023,31.4,300
+bom,bom,Viewbank,300,11/02/2023,30.7,300
+bom,bom,Viewbank,300,12/02/2023,22.1,300
+bom,bom,Viewbank,300,13/02/2023,21.4,300
+bom,bom,Viewbank,300,14/02/2023,25.6,300
+bom,bom,Viewbank,300,15/02/2023,33.3,300
+bom,bom,Viewbank,300,16/02/2023,37.9,300
+bom,bom,Viewbank,300,17/02/2023,41.4,300
+bom,bom,Viewbank,300,18/02/2023,26,300
+bom,bom,Viewbank,300,19/02/2023,29.4,300
+bom,bom,Viewbank,300,20/02/2023,28,300
+bom,bom,Viewbank,300,21/02/2023,24,300
+bom,bom,Viewbank,300,22/02/2023,31.7,300
+bom,bom,Viewbank,300,23/02/2023,32.7,300
+bom,bom,Viewbank,300,24/02/2023,32.9,300
+bom,bom,Viewbank,300,25/02/2023,27.1,300
+bom,bom,Viewbank,300,26/02/2023,25.7,300
+bom,bom,Viewbank,300,27/02/2023,19.9,300
+bom,bom,Viewbank,300,28/02/2023,18,300
+cws,wunderground,IMELBO2405,161,2/01/2023,33.39,600
+cws,wunderground,IMELBO2405,161,3/01/2023,22.78,600
+cws,wunderground,IMELBO2405,161,4/01/2023,17.89,600
+cws,wunderground,IMELBO2405,161,5/01/2023,23,600
+cws,wunderground,IMELBO2405,161,6/01/2023,25.94,600
+cws,wunderground,IMELBO2405,161,7/01/2023,30.94,600
+cws,wunderground,IMELBO2405,161,8/01/2023,32.39,600
+cws,wunderground,IMELBO2405,161,9/01/2023,29.06,600
+cws,wunderground,IMELBO2405,161,10/01/2023,24.94,600
+cws,wunderground,IMELBO2405,161,11/01/2023,31.94,600
+cws,wunderground,IMELBO2405,161,12/01/2023,27.11,600
+cws,wunderground,IMELBO2405,161,13/01/2023,27.89,600
+cws,wunderground,IMELBO2405,161,14/01/2023,38.28,600
+cws,wunderground,IMELBO2405,161,15/01/2023,22.89,600
+cws,wunderground,IMELBO2405,161,16/01/2023,29.72,600
+cws,wunderground,IMELBO2405,161,17/01/2023,38.17,600
+cws,wunderground,IMELBO2405,161,18/01/2023,23.22,600
+cws,wunderground,IMELBO2405,161,19/01/2023,19.22,600
+cws,wunderground,IMELBO2405,161,20/01/2023,24,600
+cws,wunderground,IMELBO2405,161,21/01/2023,25.44,600
+cws,wunderground,IMELBO2405,161,22/01/2023,26.44,600
+cws,wunderground,IMELBO2405,161,23/01/2023,28.78,600
+cws,wunderground,IMELBO2405,161,24/01/2023,28.39,600
+cws,wunderground,IMELBO2405,161,25/01/2023,30.39,600
+cws,wunderground,IMELBO2405,161,26/01/2023,23.56,600
+cws,wunderground,IMELBO2405,161,27/01/2023,28.33,600
+cws,wunderground,IMELBO2405,161,28/01/2023,35.11,600
+cws,wunderground,IMELBO2405,161,29/01/2023,23,600
+cws,wunderground,IMELBO2405,161,30/01/2023,23.5,600
+cws,wunderground,IMELBO2405,161,31/01/2023,25,600
+cws,wunderground,IMELBO2405,161,1/02/2023,21.17,600
+cws,wunderground,IMELBO2405,161,2/02/2023,21.94,600
+cws,wunderground,IMELBO2405,161,3/02/2023,19.06,600
+cws,wunderground,IMELBO2405,161,4/02/2023,22.83,600
+cws,wunderground,IMELBO2405,161,5/02/2023,20.72,600
+cws,wunderground,IMELBO2405,161,6/02/2023,23,600
+cws,wunderground,IMELBO2405,161,7/02/2023,23.22,600
+cws,wunderground,IMELBO2405,161,8/02/2023,23.83,600
+cws,wunderground,IMELBO2405,161,9/02/2023,28.61,600
+cws,wunderground,IMELBO2405,161,10/02/2023,27.22,600
+cws,wunderground,IMELBO2405,161,11/02/2023,29,600
+cws,wunderground,IMELBO2405,161,12/02/2023,21.78,600
+cws,wunderground,IMELBO2405,161,13/02/2023,22,600
+cws,wunderground,IMELBO2405,161,14/02/2023,23.56,600
+cws,wunderground,IMELBO2405,161,15/02/2023,33.17,600
+cws,wunderground,IMELBO2405,161,16/02/2023,38.28,600
+cws,wunderground,IMELBO2405,161,17/02/2023,41.39,600
+cws,wunderground,IMELBO2405,161,18/02/2023,24.61,600
+cws,wunderground,IMELBO2405,161,19/02/2023,27.5,600
+cws,wunderground,IMELBO2405,161,20/02/2023,27.22,600
+cws,wunderground,IMELBO2405,161,21/02/2023,22.17,600
+cws,wunderground,IMELBO2405,161,22/02/2023,30.33,600
+cws,wunderground,IMELBO2405,161,23/02/2023,33.17,600
+cws,wunderground,IMELBO2405,161,24/02/2023,33.61,600
+cws,wunderground,IMELBO2405,161,25/02/2023,26.22,600
+cws,wunderground,IMELBO2405,161,26/02/2023,24.33,600
+cws,wunderground,IMELBO2405,161,27/02/2023,21.78,600
+cws,wunderground,IMELBO2405,161,28/02/2023,18.39,600
+cws,netatmo,3746,1021,1/12/2022,19.1,300
+cws,netatmo,3746,1021,2/12/2022,24.5,300
+cws,netatmo,3746,1021,3/12/2022,27.8,300
+cws,netatmo,3746,1021,4/12/2022,31.6,300
+cws,netatmo,3746,1021,5/12/2022,18.1,300
+cws,netatmo,3746,1021,6/12/2022,20.8,300
+cws,netatmo,3746,1021,7/12/2022,20.3,300
+cws,netatmo,3746,1021,8/12/2022,16.1,300
+cws,netatmo,3746,1021,9/12/2022,18.4,300
+cws,netatmo,3746,1021,10/12/2022,25,300
+cws,netatmo,3746,1021,11/12/2022,26.2,300
+cws,netatmo,3746,1021,12/12/2022,18.1,300
+cws,netatmo,3746,1021,13/12/2022,16.1,300
+cws,netatmo,3746,1021,14/12/2022,15.8,300
+cws,netatmo,3746,1021,15/12/2022,16.2,300
+cws,netatmo,3746,1021,16/12/2022,20.3,300
+cws,netatmo,3746,1021,17/12/2022,22.5,300
+cws,netatmo,3746,1021,18/12/2022,24,300
+cws,netatmo,3746,1021,19/12/2022,25.4,300
+cws,netatmo,3746,1021,20/12/2022,26.6,300
+cws,netatmo,3746,1021,21/12/2022,26.9,300
+cws,netatmo,3746,1021,22/12/2022,23.4,300
+cws,netatmo,3746,1021,23/12/2022,24.5,300
+cws,netatmo,3746,1021,24/12/2022,25.8,300
+cws,netatmo,3746,1021,25/12/2022,31.1,300
+cws,netatmo,3746,1021,26/12/2022,29.8,300
+cws,netatmo,3746,1021,27/12/2022,34.9,300
+cws,netatmo,3746,1021,28/12/2022,29.7,300
+cws,netatmo,3746,1021,29/12/2022,19.4,300
+cws,netatmo,3746,1021,30/12/2022,26.7,300
+cws,netatmo,3746,1021,31/12/2022,29.6,300
+cws,netatmo,3746,1021,1/01/2023,32.4,300
+cws,netatmo,3746,1021,2/01/2023,30.8,300
+cws,netatmo,3746,1021,3/01/2023,21.6,300
+cws,netatmo,3746,1021,4/01/2023,17.7,300
+cws,netatmo,3746,1021,5/01/2023,22.5,300
+cws,netatmo,3746,1021,6/01/2023,25.6,300
+cws,netatmo,3746,1021,7/01/2023,28.9,300
+cws,netatmo,3746,1021,8/01/2023,30.9,300
+cws,netatmo,3746,1021,9/01/2023,26.8,300
+cws,netatmo,3746,1021,10/01/2023,24.2,300
+cws,netatmo,3746,1021,11/01/2023,31.4,300
+cws,netatmo,3746,1021,12/01/2023,26.4,300
+cws,netatmo,3746,1021,13/01/2023,26.6,300
+cws,netatmo,3746,1021,14/01/2023,34.1,300
+cws,netatmo,3746,1021,15/01/2023,28.3,300
+cws,netatmo,3746,1021,16/01/2023,27.1,300
+cws,netatmo,3746,1021,17/01/2023,33.2,300
+cws,netatmo,3746,1021,18/01/2023,26.2,300
+cws,netatmo,3746,1021,19/01/2023,18.7,300
+cws,netatmo,3746,1021,20/01/2023,22.9,300
+cws,netatmo,3746,1021,21/01/2023,24.8,300
+cws,netatmo,3746,1021,22/01/2023,25.6,300
+cws,netatmo,3746,1021,23/01/2023,28.2,300
+cws,netatmo,3746,1021,24/01/2023,24.3,300
+cws,netatmo,3746,1021,25/01/2023,28.2,300
+cws,netatmo,3746,1021,26/01/2023,23.6,300
+cws,netatmo,3746,1021,27/01/2023,27.9,300
+cws,netatmo,3746,1021,28/01/2023,29.8,300
+cws,netatmo,3746,1021,29/01/2023,23.4,300
+cws,netatmo,3746,1021,30/01/2023,21.7,300
+cws,netatmo,3746,1021,31/01/2023,24.1,300
+cws,netatmo,3746,1021,1/02/2023,20.1,300
+cws,netatmo,3746,1021,8/02/2023,24,300
+cws,netatmo,3746,1021,9/02/2023,27.4,300
+cws,netatmo,3746,1021,10/02/2023,28.3,300
+cws,netatmo,3746,1021,11/02/2023,26.2,300
+cws,netatmo,3746,1021,12/02/2023,22.4,300
+cws,netatmo,3746,1021,13/02/2023,19.8,300
+cws,netatmo,3746,1021,14/02/2023,23.9,300
+cws,netatmo,3746,1021,15/02/2023,26,300
+cws,netatmo,3746,1021,16/02/2023,33.4,300
+cws,netatmo,3746,1021,17/02/2023,33.9,300
+cws,netatmo,3746,1021,18/02/2023,24.6,300
+cws,netatmo,3746,1021,19/02/2023,25.4,300
+cws,netatmo,3746,1021,20/02/2023,25.8,300
+cws,netatmo,3746,1021,21/02/2023,23.3,300
+cws,netatmo,3746,1021,22/02/2023,26.6,300
+cws,netatmo,3746,1021,23/02/2023,28.9,300
+cws,netatmo,3746,1021,24/02/2023,30,300
+cws,netatmo,3746,1021,25/02/2023,25.2,300
+cws,netatmo,3746,1021,26/02/2023,21.8,300
+cws,netatmo,3746,1021,27/02/2023,19.6,300
+cws,netatmo,3746,1021,28/02/2023,18,300
+cws,netatmo,3747,1024,1/12/2022,22.3,300
+cws,netatmo,3747,1024,2/12/2022,27,300
+cws,netatmo,3747,1024,3/12/2022,34,300
+cws,netatmo,3747,1024,4/12/2022,29,300
+cws,netatmo,3747,1024,5/12/2022,19,300
+cws,netatmo,3747,1024,6/12/2022,23.9,300
+cws,netatmo,3747,1024,7/12/2022,20.9,300
+cws,netatmo,3747,1024,8/12/2022,20.6,300
+cws,netatmo,3747,1024,9/12/2022,20.4,300
+cws,netatmo,3747,1024,10/12/2022,25.8,300
+cws,netatmo,3747,1024,11/12/2022,28.6,300
+cws,netatmo,3747,1024,12/12/2022,16.9,300
+cws,netatmo,3747,1024,13/12/2022,18.5,300
+cws,netatmo,3747,1024,14/12/2022,19.4,300
+cws,netatmo,3747,1024,15/12/2022,19.1,300
+cws,netatmo,3747,1024,16/12/2022,19.7,300
+cws,netatmo,3747,1024,17/12/2022,23.3,300
+cws,netatmo,3747,1024,18/12/2022,25.1,300
+cws,netatmo,3747,1024,19/12/2022,23.9,300
+cws,netatmo,3747,1024,20/12/2022,25.4,300
+cws,netatmo,3747,1024,21/12/2022,27.8,300
+cws,netatmo,3747,1024,22/12/2022,25.5,300
+cws,netatmo,3747,1024,23/12/2022,24.2,300
+cws,netatmo,3747,1024,24/12/2022,18.5,300
+cws,netatmo,3747,1024,25/12/2022,32.4,300
+cws,netatmo,3747,1024,26/12/2022,36.4,300
+cws,netatmo,3747,1024,27/12/2022,37.2,300
+cws,netatmo,3747,1024,28/12/2022,27.8,300
+cws,netatmo,3747,1024,29/12/2022,21.9,300
+cws,netatmo,3747,1024,30/12/2022,34.3,300
+cws,netatmo,3747,1024,31/12/2022,33.8,300
+cws,netatmo,3747,1024,1/01/2023,32.7,300
+cws,netatmo,3747,1024,2/01/2023,30.6,300
+cws,netatmo,3747,1024,3/01/2023,23.8,300
+cws,netatmo,3747,1024,4/01/2023,18.3,300
+cws,netatmo,3747,1024,5/01/2023,21.6,300
+cws,netatmo,3747,1024,6/01/2023,24.7,300
+cws,netatmo,3747,1024,7/01/2023,28.6,300
+cws,netatmo,3747,1024,8/01/2023,32.1,300
+cws,netatmo,3747,1024,9/01/2023,27.1,300
+cws,netatmo,3747,1024,10/01/2023,23.7,300
+cws,netatmo,3747,1024,11/01/2023,32,300
+cws,netatmo,3747,1024,12/01/2023,27.5,300
+cws,netatmo,3747,1024,13/01/2023,26.6,300
+cws,netatmo,3747,1024,14/01/2023,34,300
+cws,netatmo,3747,1024,15/01/2023,23,300
+cws,netatmo,3747,1024,16/01/2023,32.6,300
+cws,netatmo,3747,1024,17/01/2023,28.7,300
+cws,netatmo,3747,1024,18/01/2023,24.1,300
+cws,netatmo,3747,1024,19/01/2023,21.4,300
+cws,netatmo,3747,1024,20/01/2023,22.4,300
+cws,netatmo,3747,1024,21/01/2023,29,300
+cws,netatmo,3747,1024,22/01/2023,27.3,300
+cws,netatmo,3747,1024,23/01/2023,27.9,300
+cws,netatmo,3747,1024,24/01/2023,27.8,300
+cws,netatmo,3747,1024,25/01/2023,32.6,300
+cws,netatmo,3747,1024,26/01/2023,25.1,300
+cws,netatmo,3747,1024,27/01/2023,29.7,300
+cws,netatmo,3747,1024,28/01/2023,35.5,300
+cws,netatmo,3747,1024,29/01/2023,24.8,300
+cws,netatmo,3747,1024,30/01/2023,24.2,300
+cws,netatmo,3747,1024,31/01/2023,25.8,300
+cws,netatmo,3747,1024,1/02/2023,21.5,300
+cws,netatmo,3747,1024,2/02/2023,22.7,300
+cws,netatmo,3747,1024,3/02/2023,17.9,300
+cws,netatmo,3747,1024,4/02/2023,22,300
+cws,netatmo,3747,1024,5/02/2023,22.4,300
+cws,netatmo,3747,1024,6/02/2023,21,300
+cws,netatmo,3747,1024,7/02/2023,23.3,300
+cws,netatmo,3747,1024,8/02/2023,24.5,300
+cws,netatmo,3747,1024,9/02/2023,27.4,300
+cws,netatmo,3747,1024,10/02/2023,31.7,300
+cws,netatmo,3747,1024,11/02/2023,26,300
+cws,netatmo,3747,1024,12/02/2023,23.4,300
+cws,netatmo,3747,1024,13/02/2023,22.3,300
+cws,netatmo,3747,1024,14/02/2023,22.4,300
+cws,netatmo,3747,1024,15/02/2023,32.4,300
+cws,netatmo,3747,1024,16/02/2023,38.5,300
+cws,netatmo,3747,1024,17/02/2023,39.1,300
+cws,netatmo,3747,1024,18/02/2023,26.5,300
+cws,netatmo,3747,1024,19/02/2023,26.6,300
+cws,netatmo,3747,1024,20/02/2023,25.4,300
+cws,netatmo,3747,1024,21/02/2023,23.1,300
+cws,netatmo,3747,1024,22/02/2023,28.4,300
+cws,netatmo,3747,1024,23/02/2023,33.1,300
+cws,netatmo,3747,1024,24/02/2023,31,300
+cws,netatmo,3747,1024,25/02/2023,25.8,300
+cws,netatmo,3747,1024,26/02/2023,25.1,300
+cws,netatmo,3747,1024,27/02/2023,20.4,300
+cws,netatmo,3747,1024,28/02/2023,19.1,300
+cws,netatmo,3739,1203,1/12/2022,21.1,200
+cws,netatmo,3739,1203,2/12/2022,33.9,200
+cws,netatmo,3739,1203,3/12/2022,37.2,200
+cws,netatmo,3739,1203,4/12/2022,32.8,200
+cws,netatmo,3739,1203,5/12/2022,18.6,200
+cws,netatmo,3739,1203,6/12/2022,22.6,200
+cws,netatmo,3739,1203,7/12/2022,22.4,200
+cws,netatmo,3739,1203,8/12/2022,17.2,200
+cws,netatmo,3739,1203,9/12/2022,19.3,200
+cws,netatmo,3739,1203,10/12/2022,25,200
+cws,netatmo,3739,1203,11/12/2022,25,200
+cws,netatmo,3739,1203,12/12/2022,16.4,200
+cws,netatmo,3739,1203,13/12/2022,17.5,200
+cws,netatmo,3739,1203,14/12/2022,16.6,200
+cws,netatmo,3739,1203,15/12/2022,17.9,200
+cws,netatmo,3739,1203,16/12/2022,19.8,200
+cws,netatmo,3739,1203,17/12/2022,22.8,200
+cws,netatmo,3739,1203,18/12/2022,24.2,200
+cws,netatmo,3739,1203,19/12/2022,25.7,200
+cws,netatmo,3739,1203,20/12/2022,27.2,200
+cws,netatmo,3739,1203,21/12/2022,28.9,200
+cws,netatmo,3739,1203,22/12/2022,23.7,200
+cws,netatmo,3739,1203,23/12/2022,24.5,200
+cws,netatmo,3739,1203,24/12/2022,25.7,200
+cws,netatmo,3739,1203,25/12/2022,30.9,200
+cws,netatmo,3739,1203,26/12/2022,36.2,200
+cws,netatmo,3739,1203,27/12/2022,34.9,200
+cws,netatmo,3739,1203,28/12/2022,27.9,200
+cws,netatmo,3739,1203,29/12/2022,20.2,200
+cws,netatmo,3739,1203,30/12/2022,26.4,200
+cws,netatmo,3739,1203,31/12/2022,30.1,200
+cws,netatmo,3739,1203,1/01/2023,34.4,200
+cws,netatmo,3739,1203,2/01/2023,29.3,200
+cws,netatmo,3739,1203,3/01/2023,22.3,200
+cws,netatmo,3739,1203,4/01/2023,17.4,200
+cws,netatmo,3739,1203,5/01/2023,21.7,200
+cws,netatmo,3739,1203,6/01/2023,25.4,200
+cws,netatmo,3739,1203,7/01/2023,29.9,200
+cws,netatmo,3739,1203,8/01/2023,32.6,200
+cws,netatmo,3739,1203,9/01/2023,30.2,200
+cws,netatmo,3739,1203,10/01/2023,25.2,200
+cws,netatmo,3739,1203,11/01/2023,31,200
+cws,netatmo,3739,1203,12/01/2023,27,200
+cws,netatmo,3739,1203,13/01/2023,26.9,200
+cws,netatmo,3739,1203,14/01/2023,40.5,200
+cws,netatmo,3739,1203,15/01/2023,26.8,200
+cws,netatmo,3739,1203,16/01/2023,31.2,200
+cws,netatmo,3739,1203,17/01/2023,36.6,200
+cws,netatmo,3739,1203,18/01/2023,22.9,200
+cws,netatmo,3739,1203,19/01/2023,21.3,200
+cws,netatmo,3739,1203,20/01/2023,23.6,200
+cws,netatmo,3739,1203,21/01/2023,28.5,200
+cws,netatmo,3739,1203,22/01/2023,25.8,200
+cws,netatmo,3739,1203,23/01/2023,28.2,200
+cws,netatmo,3739,1203,24/01/2023,27.4,200
+cws,netatmo,3739,1203,25/01/2023,33.8,200
+cws,netatmo,3739,1203,26/01/2023,23.6,200
+cws,netatmo,3739,1203,27/01/2023,27.6,200
+cws,netatmo,3739,1203,28/01/2023,32.2,200
+cws,netatmo,3739,1203,29/01/2023,23.2,200
+cws,netatmo,3739,1203,30/01/2023,22.3,200
+cws,netatmo,3739,1203,31/01/2023,24.4,200
+cws,netatmo,3739,1203,1/02/2023,20.7,200
+cws,netatmo,3739,1203,2/02/2023,21.4,200
+cws,netatmo,3739,1203,3/02/2023,17.3,200
+cws,netatmo,3739,1203,4/02/2023,23.1,200
+cws,netatmo,3739,1203,5/02/2023,20.1,200
+cws,netatmo,3739,1203,6/02/2023,21.9,200
+cws,netatmo,3739,1203,7/02/2023,22.9,200
+cws,netatmo,3739,1203,8/02/2023,23.7,200
+cws,netatmo,3739,1203,9/02/2023,35.8,200
+cws,netatmo,3739,1203,10/02/2023,35.3,200
+cws,netatmo,3739,1203,11/02/2023,27.4,200
+cws,netatmo,3739,1203,12/02/2023,22.2,200
+cws,netatmo,3739,1203,13/02/2023,22.3,200
+cws,netatmo,3739,1203,14/02/2023,32.4,200
+cws,netatmo,3739,1203,15/02/2023,33.4,200
+cws,netatmo,3739,1203,16/02/2023,38.8,200
+cws,netatmo,3739,1203,17/02/2023,38.2,200
+cws,netatmo,3739,1203,18/02/2023,34.6,200
+cws,netatmo,3739,1203,19/02/2023,38.4,200
+cws,netatmo,3739,1203,20/02/2023,34.1,200
+cws,netatmo,3739,1203,21/02/2023,30.8,200
+cws,netatmo,3739,1203,22/02/2023,30.4,200
+cws,netatmo,3739,1203,23/02/2023,39.4,200
+cws,netatmo,3739,1203,24/02/2023,40.2,200
+cws,netatmo,3739,1203,25/02/2023,25.2,200
+cws,netatmo,3739,1203,26/02/2023,24.6,200
+cws,netatmo,3739,1203,27/02/2023,21.2,200
+cws,netatmo,3739,1203,28/02/2023,18,200
+cws,wunderground,IMELBO3636,86,1/12/2022,20.5,200
+cws,wunderground,IMELBO3636,86,2/12/2022,26.11,200
+cws,wunderground,IMELBO3636,86,3/12/2022,32.61,200
+cws,wunderground,IMELBO3636,86,4/12/2022,34.94,200
+cws,wunderground,IMELBO3636,86,5/12/2022,18.3,200
+cws,wunderground,IMELBO3636,86,6/12/2022,23.06,200
+cws,wunderground,IMELBO3636,86,7/12/2022,20.28,200
+cws,wunderground,IMELBO3636,86,8/12/2022,16.28,200
+cws,wunderground,IMELBO3636,86,9/12/2022,18,200
+cws,wunderground,IMELBO3636,86,10/12/2022,26.89,200
+cws,wunderground,IMELBO3636,86,11/12/2022,27.89,200
+cws,wunderground,IMELBO3636,86,12/12/2022,17.56,200
+cws,wunderground,IMELBO3636,86,13/12/2022,17.72,200
+cws,wunderground,IMELBO3636,86,14/12/2022,15,200
+cws,wunderground,IMELBO3636,86,15/12/2022,17.17,200
+cws,wunderground,IMELBO3636,86,16/12/2022,20.17,200
+cws,wunderground,IMELBO3636,86,17/12/2022,24.17,200
+cws,wunderground,IMELBO3636,86,18/12/2022,26.28,200
+cws,wunderground,IMELBO3636,86,19/12/2022,26.72,200
+cws,wunderground,IMELBO3636,86,20/12/2022,30.11,200
+cws,wunderground,IMELBO3636,86,21/12/2022,29.78,200
+cws,wunderground,IMELBO3636,86,22/12/2022,26.5,200
+cws,wunderground,IMELBO3636,86,23/12/2022,26.11,200
+cws,wunderground,IMELBO3636,86,24/12/2022,27.28,200
+cws,wunderground,IMELBO3636,86,25/12/2022,34.72,200
+cws,wunderground,IMELBO3636,86,26/12/2022,32.33,200
+cws,wunderground,IMELBO3636,86,27/12/2022,37.72,200
+cws,wunderground,IMELBO3636,86,28/12/2022,30,200
+cws,wunderground,IMELBO3636,86,29/12/2022,19.06,200
+cws,wunderground,IMELBO3636,86,30/12/2022,29.17,200
+cws,wunderground,IMELBO3636,86,31/12/2022,30.72,200
+cws,wunderground,IMELBO3636,86,1/01/2023,37.11,200
+cws,wunderground,IMELBO3636,86,2/01/2023,31.94,200
+cws,wunderground,IMELBO3636,86,3/01/2023,22.5,200
+cws,wunderground,IMELBO3636,86,4/01/2023,16.06,200
+cws,wunderground,IMELBO3636,86,5/01/2023,21.94,200
+cws,wunderground,IMELBO3636,86,6/01/2023,27.83,200
+cws,wunderground,IMELBO3636,86,7/01/2023,31.89,200
+cws,wunderground,IMELBO3636,86,8/01/2023,34.06,200
+cws,wunderground,IMELBO3636,86,9/01/2023,28.39,200
+cws,wunderground,IMELBO3636,86,10/01/2023,25.56,200
+cws,wunderground,IMELBO3636,86,11/01/2023,32.94,200
+cws,wunderground,IMELBO3636,86,12/01/2023,27.83,200
+cws,wunderground,IMELBO3636,86,13/01/2023,28,200
+cws,wunderground,IMELBO3636,86,14/01/2023,37.67,200
+cws,wunderground,IMELBO3636,86,15/01/2023,23.28,200
+cws,wunderground,IMELBO3636,86,16/01/2023,28.94,200
+cws,wunderground,IMELBO3636,86,17/01/2023,36.89,200
+cws,wunderground,IMELBO3636,86,18/01/2023,22.44,200
+cws,wunderground,IMELBO3636,86,19/01/2023,18.94,200
+cws,wunderground,IMELBO3636,86,20/01/2023,24.5,200
+cws,wunderground,IMELBO3636,86,21/01/2023,25.5,200
+cws,wunderground,IMELBO3636,86,22/01/2023,26,200
+cws,wunderground,IMELBO3636,86,23/01/2023,29.5,200
+cws,wunderground,IMELBO3636,86,24/01/2023,27.72,200
+cws,wunderground,IMELBO3636,86,25/01/2023,31.89,200
+cws,wunderground,IMELBO3636,86,26/01/2023,23.5,200
+cws,wunderground,IMELBO3636,86,27/01/2023,29.72,200
+cws,wunderground,IMELBO3636,86,28/01/2023,35.17,200
+cws,wunderground,IMELBO3636,86,29/01/2023,23.78,200
+cws,wunderground,IMELBO3636,86,30/01/2023,21.72,200
+cws,wunderground,IMELBO3636,86,31/01/2023,25.17,200
+cws,wunderground,IMELBO3636,86,1/02/2023,21,200
+cws,wunderground,IMELBO3636,86,2/02/2023,20.83,200
+cws,wunderground,IMELBO3636,86,3/02/2023,18.5,200
+cws,wunderground,IMELBO3636,86,4/02/2023,21.17,200
+cws,wunderground,IMELBO3636,86,5/02/2023,20.67,200
+cws,wunderground,IMELBO3636,86,6/02/2023,23.33,200
+cws,wunderground,IMELBO3636,86,7/02/2023,22.94,200
+cws,wunderground,IMELBO3636,86,8/02/2023,24.06,200
+cws,wunderground,IMELBO3636,86,9/02/2023,29.56,200
+cws,wunderground,IMELBO3636,86,10/02/2023,28.33,200
+cws,wunderground,IMELBO3636,86,11/02/2023,29,200
+cws,wunderground,IMELBO3636,86,12/02/2023,21.28,200
+cws,wunderground,IMELBO3636,86,13/02/2023,21.11,200
+cws,wunderground,IMELBO3636,86,14/02/2023,23.5,200
+cws,wunderground,IMELBO3636,86,15/02/2023,33.5,200
+cws,wunderground,IMELBO3636,86,16/02/2023,37.11,200
+cws,wunderground,IMELBO3636,86,17/02/2023,41.17,200
+cws,wunderground,IMELBO3636,86,18/02/2023,25.78,200
+cws,wunderground,IMELBO3636,86,19/02/2023,31,200
+cws,wunderground,IMELBO3636,86,20/02/2023,28.06,200
+cws,wunderground,IMELBO3636,86,21/02/2023,21.83,200
+cws,wunderground,IMELBO3636,86,22/02/2023,32.22,200
+cws,wunderground,IMELBO3636,86,23/02/2023,32.94,200
+cws,wunderground,IMELBO3636,86,24/02/2023,32.5,200
+cws,wunderground,IMELBO3636,86,25/02/2023,27.06,200
+cws,wunderground,IMELBO3636,86,26/02/2023,24.56,200
+cws,wunderground,IMELBO3636,86,27/02/2023,20.61,200
+cws,wunderground,IMELBO3636,86,28/02/2023,17.06,200
+cws,wunderground,IVCTSTRA3,87,1/12/2022,21.94,200
+cws,wunderground,IVCTSTRA3,87,2/12/2022,26.83,200
+cws,wunderground,IVCTSTRA3,87,3/12/2022,34.06,200
+cws,wunderground,IVCTSTRA3,87,4/12/2022,37.56,200
+cws,wunderground,IVCTSTRA3,87,5/12/2022,21.2,200
+cws,wunderground,IVCTSTRA3,87,6/12/2022,24.78,200
+cws,wunderground,IVCTSTRA3,87,7/12/2022,21.44,200
+cws,wunderground,IVCTSTRA3,87,8/12/2022,18,200
+cws,wunderground,IVCTSTRA3,87,9/12/2022,20.28,200
+cws,wunderground,IVCTSTRA3,87,10/12/2022,30.06,200
+cws,wunderground,IVCTSTRA3,87,11/12/2022,30.39,200
+cws,wunderground,IVCTSTRA3,87,12/12/2022,19.17,200
+cws,wunderground,IVCTSTRA3,87,13/12/2022,17.94,200
+cws,wunderground,IVCTSTRA3,87,14/12/2022,17.44,200
+cws,wunderground,IVCTSTRA3,87,15/12/2022,19.22,200
+cws,wunderground,IVCTSTRA3,87,16/12/2022,20.5,200
+cws,wunderground,IVCTSTRA3,87,17/12/2022,24.22,200
+cws,wunderground,IVCTSTRA3,87,18/12/2022,26.22,200
+cws,wunderground,IVCTSTRA3,87,19/12/2022,28.33,200
+cws,wunderground,IVCTSTRA3,87,20/12/2022,29.83,200
+cws,wunderground,IVCTSTRA3,87,21/12/2022,32.72,200
+cws,wunderground,IVCTSTRA3,87,22/12/2022,26.22,200
+cws,wunderground,IVCTSTRA3,87,23/12/2022,26.67,200
+cws,wunderground,IVCTSTRA3,87,24/12/2022,27.44,200
+cws,wunderground,IVCTSTRA3,87,25/12/2022,34.78,200
+cws,wunderground,IVCTSTRA3,87,26/12/2022,33.44,200
+cws,wunderground,IVCTSTRA3,87,27/12/2022,41.33,200
+cws,wunderground,IVCTSTRA3,87,28/12/2022,29.5,200
+cws,wunderground,IVCTSTRA3,87,29/12/2022,20.89,200
+cws,wunderground,IVCTSTRA3,87,30/12/2022,30.44,200
+cws,wunderground,IVCTSTRA3,87,31/12/2022,33.22,200
+cws,wunderground,IVCTSTRA3,87,1/01/2023,39.06,200
+cws,wunderground,IVCTSTRA3,87,2/01/2023,35.5,200
+cws,wunderground,IVCTSTRA3,87,3/01/2023,23.33,200
+cws,wunderground,IVCTSTRA3,87,4/01/2023,16.94,200
+cws,wunderground,IVCTSTRA3,87,5/01/2023,23.78,200
+cws,wunderground,IVCTSTRA3,87,6/01/2023,28.56,200
+cws,wunderground,IVCTSTRA3,87,7/01/2023,34.06,200
+cws,wunderground,IVCTSTRA3,87,8/01/2023,35.11,200
+cws,wunderground,IVCTSTRA3,87,9/01/2023,32.33,200
+cws,wunderground,IVCTSTRA3,87,10/01/2023,27.17,200
+cws,wunderground,IVCTSTRA3,87,11/01/2023,36.44,200
+cws,wunderground,IVCTSTRA3,87,12/01/2023,30.06,200
+cws,wunderground,IVCTSTRA3,87,13/01/2023,29.61,200
+cws,wunderground,IVCTSTRA3,87,14/01/2023,40.39,200
+cws,wunderground,IVCTSTRA3,87,15/01/2023,24.11,200
+cws,wunderground,IVCTSTRA3,87,16/01/2023,30.06,200
+cws,wunderground,IVCTSTRA3,87,17/01/2023,39.44,200
+cws,wunderground,IVCTSTRA3,87,18/01/2023,22.5,200
+cws,wunderground,IVCTSTRA3,87,19/01/2023,20.22,200
+cws,wunderground,IVCTSTRA3,87,20/01/2023,25.72,200
+cws,wunderground,IVCTSTRA3,87,21/01/2023,27.78,200
+cws,wunderground,IVCTSTRA3,87,22/01/2023,27.11,200
+cws,wunderground,IVCTSTRA3,87,23/01/2023,30.78,200
+cws,wunderground,IVCTSTRA3,87,24/01/2023,30.33,200
+cws,wunderground,IVCTSTRA3,87,25/01/2023,32.72,200
+cws,wunderground,IVCTSTRA3,87,26/01/2023,23.33,200
+cws,wunderground,IVCTSTRA3,87,27/01/2023,30.56,200
+cws,wunderground,IVCTSTRA3,87,28/01/2023,36.28,200
+cws,wunderground,IVCTSTRA3,87,29/01/2023,24.39,200
+cws,wunderground,IVCTSTRA3,87,30/01/2023,23.11,200
+cws,wunderground,IVCTSTRA3,87,31/01/2023,27.11,200
+cws,wunderground,IVCTSTRA3,87,1/02/2023,24.06,200
+cws,wunderground,IVCTSTRA3,87,2/02/2023,22.67,200
+cws,wunderground,IVCTSTRA3,87,3/02/2023,19.56,200
+cws,wunderground,IVCTSTRA3,87,4/02/2023,22.83,200
+cws,wunderground,IVCTSTRA3,87,5/02/2023,21.72,200
+cws,wunderground,IVCTSTRA3,87,6/02/2023,24.78,200
+cws,wunderground,IVCTSTRA3,87,7/02/2023,23.94,200
+cws,wunderground,IVCTSTRA3,87,8/02/2023,24.83,200
+cws,wunderground,IVCTSTRA3,87,9/02/2023,30.78,200
+cws,wunderground,IVCTSTRA3,87,10/02/2023,29.61,200
+cws,wunderground,IVCTSTRA3,87,11/02/2023,33.06,200
+cws,wunderground,IVCTSTRA3,87,12/02/2023,24,200
+cws,wunderground,IVCTSTRA3,87,13/02/2023,23.39,200
+cws,wunderground,IVCTSTRA3,87,14/02/2023,25.83,200
+cws,wunderground,IVCTSTRA3,87,15/02/2023,34.89,200
+cws,wunderground,IVCTSTRA3,87,16/02/2023,40.06,200
+cws,wunderground,IVCTSTRA3,87,17/02/2023,42.61,200
+cws,wunderground,IVCTSTRA3,87,18/02/2023,27.33,200
+cws,wunderground,IVCTSTRA3,87,19/02/2023,31,200
+cws,wunderground,IVCTSTRA3,87,20/02/2023,29.39,200
+cws,wunderground,IVCTSTRA3,87,21/02/2023,19.22,200
+cws,wunderground,IVCTSTRA3,87,22/02/2023,32.72,200
+cws,wunderground,IVCTSTRA3,87,23/02/2023,36.83,200
+cws,wunderground,IVCTSTRA3,87,24/02/2023,36.06,200
+cws,wunderground,IVCTSTRA3,87,25/02/2023,27.39,200
+cws,wunderground,IVCTSTRA3,87,26/02/2023,26.83,200
+cws,wunderground,IVCTSTRA3,87,27/02/2023,21.11,200
+cws,wunderground,IVCTSTRA3,87,28/02/2023,17.5,200
+cws,wunderground,IMELBO4076,88,1/12/2022,20.72,200
+cws,wunderground,IMELBO4076,88,2/12/2022,26.39,200
+cws,wunderground,IMELBO4076,88,3/12/2022,32.67,200
+cws,wunderground,IMELBO4076,88,4/12/2022,36.22,200
+cws,wunderground,IMELBO4076,88,5/12/2022,19.6,200
+cws,wunderground,IMELBO4076,88,6/12/2022,23.5,200
+cws,wunderground,IMELBO4076,88,7/12/2022,21.67,200
+cws,wunderground,IMELBO4076,88,8/12/2022,16.94,200
+cws,wunderground,IMELBO4076,88,9/12/2022,19.56,200
+cws,wunderground,IMELBO4076,88,10/12/2022,28.78,200
+cws,wunderground,IMELBO4076,88,11/12/2022,29.33,200
+cws,wunderground,IMELBO4076,88,12/12/2022,18.33,200
+cws,wunderground,IMELBO4076,88,13/12/2022,17.61,200
+cws,wunderground,IMELBO4076,88,14/12/2022,16.67,200
+cws,wunderground,IMELBO4076,88,15/12/2022,19.22,200
+cws,wunderground,IMELBO4076,88,16/12/2022,20.33,200
+cws,wunderground,IMELBO4076,88,17/12/2022,23.94,200
+cws,wunderground,IMELBO4076,88,18/12/2022,25.33,200
+cws,wunderground,IMELBO4076,88,19/12/2022,27.5,200
+cws,wunderground,IMELBO4076,88,20/12/2022,29.11,200
+cws,wunderground,IMELBO4076,88,21/12/2022,31.22,200
+cws,wunderground,IMELBO4076,88,22/12/2022,27.22,200
+cws,wunderground,IMELBO4076,88,23/12/2022,26.61,200
+cws,wunderground,IMELBO4076,88,24/12/2022,27,200
+cws,wunderground,IMELBO4076,88,25/12/2022,33.61,200
+cws,wunderground,IMELBO4076,88,26/12/2022,32.33,200
+cws,wunderground,IMELBO4076,88,27/12/2022,39.17,200
+cws,wunderground,IMELBO4076,88,28/12/2022,28.78,200
+cws,wunderground,IMELBO4076,88,29/12/2022,19.94,200
+cws,wunderground,IMELBO4076,88,30/12/2022,28.5,200
+cws,wunderground,IMELBO4076,88,31/12/2022,32.28,200
+cws,wunderground,IMELBO4076,88,1/01/2023,38,200
+cws,wunderground,IMELBO4076,88,2/01/2023,33.78,200
+cws,wunderground,IMELBO4076,88,3/01/2023,22.61,200
+cws,wunderground,IMELBO4076,88,4/01/2023,16.44,200
+cws,wunderground,IMELBO4076,88,5/01/2023,22.72,200
+cws,wunderground,IMELBO4076,88,6/01/2023,26.33,200
+cws,wunderground,IMELBO4076,88,7/01/2023,31.33,200
+cws,wunderground,IMELBO4076,88,8/01/2023,34.22,200
+cws,wunderground,IMELBO4076,88,9/01/2023,28.94,200
+cws,wunderground,IMELBO4076,88,10/01/2023,26,200
+cws,wunderground,IMELBO4076,88,11/01/2023,35.11,200
+cws,wunderground,IMELBO4076,88,12/01/2023,27.83,200
+cws,wunderground,IMELBO4076,88,13/01/2023,27.61,200
+cws,wunderground,IMELBO4076,88,14/01/2023,38.67,200
+cws,wunderground,IMELBO4076,88,15/01/2023,23.78,200
+cws,wunderground,IMELBO4076,88,16/01/2023,29.33,200
+cws,wunderground,IMELBO4076,88,17/01/2023,38,200
+cws,wunderground,IMELBO4076,88,18/01/2023,22.17,200
+cws,wunderground,IMELBO4076,88,19/01/2023,20.11,200
+cws,wunderground,IMELBO4076,88,20/01/2023,25.22,200
+cws,wunderground,IMELBO4076,88,21/01/2023,26.56,200
+cws,wunderground,IMELBO4076,88,22/01/2023,26.11,200
+cws,wunderground,IMELBO4076,88,23/01/2023,29.17,200
+cws,wunderground,IMELBO4076,88,24/01/2023,29.28,200
+cws,wunderground,IMELBO4076,88,25/01/2023,32.11,200
+cws,wunderground,IMELBO4076,88,26/01/2023,23.44,200
+cws,wunderground,IMELBO4076,88,27/01/2023,29.94,200
+cws,wunderground,IMELBO4076,88,28/01/2023,35.33,200
+cws,wunderground,IMELBO4076,88,29/01/2023,23.78,200
+cws,wunderground,IMELBO4076,88,30/01/2023,18.06,200
+cws,wunderground,IMELBO4076,88,1/02/2023,16.44,200
+cws,wunderground,IMELBO4076,88,2/02/2023,22.17,200
+cws,wunderground,IMELBO4076,88,3/02/2023,18.67,200
+cws,wunderground,IMELBO4076,88,4/02/2023,21.94,200
+cws,wunderground,IMELBO4076,88,5/02/2023,21.39,200
+cws,wunderground,IMELBO4076,88,6/02/2023,23.28,200
+cws,wunderground,IMELBO4076,88,7/02/2023,23.17,200
+cws,wunderground,IMELBO4076,88,8/02/2023,24.83,200
+cws,wunderground,IMELBO4076,88,9/02/2023,29.44,200
+cws,wunderground,IMELBO4076,88,10/02/2023,29.28,200
+cws,wunderground,IMELBO4076,88,11/02/2023,30.72,200
+cws,wunderground,IMELBO4076,88,12/02/2023,21,200
+cws,wunderground,IMELBO4076,88,13/02/2023,21.78,200
+cws,wunderground,IMELBO4076,88,14/02/2023,24.28,200
+cws,wunderground,IMELBO4076,88,15/02/2023,33.78,200
+cws,wunderground,IMELBO4076,88,16/02/2023,38.28,200
+cws,wunderground,IMELBO4076,88,17/02/2023,41.94,200
+cws,wunderground,IMELBO4076,88,18/02/2023,25.72,200
+cws,wunderground,IMELBO4076,88,19/02/2023,30,200
+cws,wunderground,IMELBO4076,88,20/02/2023,27.61,200
+cws,wunderground,IMELBO4076,88,21/02/2023,22.89,200
+cws,wunderground,IMELBO4076,88,22/02/2023,31.28,200
+cws,wunderground,IMELBO4076,88,23/02/2023,33.44,200
+cws,wunderground,IMELBO4076,88,24/02/2023,33.89,200
+cws,wunderground,IMELBO4076,88,25/02/2023,27.17,200
+cws,wunderground,IMELBO4076,88,26/02/2023,24.44,200
+cws,wunderground,IMELBO4076,88,27/02/2023,20.39,200
+cws,wunderground,IMELBO4076,88,28/02/2023,17.06,200
+cws,wunderground,IMELBO992,185,1/12/2022,19.33,200
+cws,wunderground,IMELBO992,185,2/12/2022,25.28,200
+cws,wunderground,IMELBO992,185,3/12/2022,31.83,200
+cws,wunderground,IMELBO992,185,4/12/2022,35.72,200
+cws,wunderground,IMELBO992,185,5/12/2022,18.7,200
+cws,wunderground,IMELBO992,185,6/12/2022,21.83,200
+cws,wunderground,IMELBO992,185,7/12/2022,20.94,200
+cws,wunderground,IMELBO992,185,8/12/2022,16.22,200
+cws,wunderground,IMELBO992,185,9/12/2022,18,200
+cws,wunderground,IMELBO992,185,10/12/2022,28.17,200
+cws,wunderground,IMELBO992,185,11/12/2022,29,200
+cws,wunderground,IMELBO992,185,12/12/2022,17.5,200
+cws,wunderground,IMELBO992,185,13/12/2022,17.72,200
+cws,wunderground,IMELBO992,185,14/12/2022,15.72,200
+cws,wunderground,IMELBO992,185,15/12/2022,17.39,200
+cws,wunderground,IMELBO992,185,16/12/2022,19.56,200
+cws,wunderground,IMELBO992,185,17/12/2022,22.28,200
+cws,wunderground,IMELBO992,185,18/12/2022,24.5,200
+cws,wunderground,IMELBO992,185,19/12/2022,26.11,200
+cws,wunderground,IMELBO992,185,20/12/2022,28.22,200
+cws,wunderground,IMELBO992,185,21/12/2022,30.61,200
+cws,wunderground,IMELBO992,185,22/12/2022,24.83,200
+cws,wunderground,IMELBO992,185,23/12/2022,24.61,200
+cws,wunderground,IMELBO992,185,24/12/2022,25.56,200
+cws,wunderground,IMELBO992,185,25/12/2022,33.5,200
+cws,wunderground,IMELBO992,185,26/12/2022,33.06,200
+cws,wunderground,IMELBO992,185,27/12/2022,39.56,200
+cws,wunderground,IMELBO992,185,28/12/2022,29.89,200
+cws,wunderground,IMELBO992,185,29/12/2022,19.11,200
+cws,wunderground,IMELBO992,185,30/12/2022,27.44,200
+cws,wunderground,IMELBO992,185,31/12/2022,29.5,200
+cws,wunderground,IMELBO992,185,1/01/2023,36.89,200
+cws,wunderground,IMELBO992,185,2/01/2023,33.39,200
+cws,wunderground,IMELBO992,185,3/01/2023,21.39,200
+cws,wunderground,IMELBO992,185,4/01/2023,16.28,200
+cws,wunderground,IMELBO992,185,5/01/2023,21.67,200
+cws,wunderground,IMELBO992,185,6/01/2023,25.5,200
+cws,wunderground,IMELBO992,185,7/01/2023,31.33,200
+cws,wunderground,IMELBO992,185,8/01/2023,33.06,200
+cws,wunderground,IMELBO992,185,9/01/2023,29.22,200
+cws,wunderground,IMELBO992,185,10/01/2023,23.61,200
+cws,wunderground,IMELBO992,185,11/01/2023,34.22,200
+cws,wunderground,IMELBO992,185,12/01/2023,26,200
+cws,wunderground,IMELBO992,185,13/01/2023,27.22,200
+cws,wunderground,IMELBO992,185,14/01/2023,38.61,200
+cws,wunderground,IMELBO992,185,15/01/2023,23.72,200
+cws,wunderground,IMELBO992,185,16/01/2023,28.72,200
+cws,wunderground,IMELBO992,185,17/01/2023,37.5,200
+cws,wunderground,IMELBO992,185,18/01/2023,22.44,200
+cws,wunderground,IMELBO992,185,19/01/2023,18.83,200
+cws,wunderground,IMELBO992,185,20/01/2023,23.22,200
+cws,wunderground,IMELBO992,185,21/01/2023,26.22,200
+cws,wunderground,IMELBO992,185,22/01/2023,25.78,200
+cws,wunderground,IMELBO992,185,23/01/2023,28.33,200
+cws,wunderground,IMELBO992,185,24/01/2023,29.22,200
+cws,wunderground,IMELBO992,185,25/01/2023,31.33,200
+cws,wunderground,IMELBO992,185,26/01/2023,22.28,200
+cws,wunderground,IMELBO992,185,27/01/2023,28.28,200
+cws,wunderground,IMELBO992,185,28/01/2023,35.22,200
+cws,wunderground,IMELBO992,185,29/01/2023,24.22,200
+cws,wunderground,IMELBO992,185,30/01/2023,21.61,200
+cws,wunderground,IMELBO992,185,1/02/2023,18.61,200
+cws,wunderground,IMELBO992,185,2/02/2023,20.78,200
+cws,wunderground,IMELBO992,185,3/02/2023,18.72,200
+cws,wunderground,IMELBO992,185,4/02/2023,22.33,200
+cws,wunderground,IMELBO992,185,5/02/2023,20.89,200
+cws,wunderground,IMELBO992,185,6/02/2023,22.17,200
+cws,wunderground,IMELBO992,185,7/02/2023,22.5,200
+cws,wunderground,IMELBO992,185,8/02/2023,22.94,200
+cws,wunderground,IMELBO992,185,9/02/2023,28.56,200
+cws,wunderground,IMELBO992,185,10/02/2023,27.28,200
+cws,wunderground,IMELBO992,185,11/02/2023,31.44,200
+cws,wunderground,IMELBO992,185,12/02/2023,20.78,200
+cws,wunderground,IMELBO992,185,13/02/2023,21.17,200
+cws,wunderground,IMELBO992,185,14/02/2023,23.33,200
+cws,wunderground,IMELBO992,185,15/02/2023,34.22,200
+cws,wunderground,IMELBO992,185,16/02/2023,37.72,200
+cws,wunderground,IMELBO992,185,17/02/2023,41.72,200
+cws,wunderground,IMELBO992,185,18/02/2023,24.67,200
+cws,wunderground,IMELBO992,185,19/02/2023,28,200
+cws,wunderground,IMELBO992,185,20/02/2023,27.28,200
+cws,wunderground,IMELBO992,185,21/02/2023,21.78,200
+cws,wunderground,IMELBO992,185,22/02/2023,30.28,200
+cws,wunderground,IMELBO992,185,23/02/2023,33.39,200
+cws,wunderground,IMELBO992,185,24/02/2023,33.78,200
+cws,wunderground,IMELBO992,185,25/02/2023,27,200
+cws,wunderground,IMELBO992,185,26/02/2023,25.72,200
+cws,wunderground,IMELBO992,185,27/02/2023,20.22,200
+cws,wunderground,IMELBO992,185,28/02/2023,17.11,200
+cws,wunderground,IMELBO3498,186,1/12/2022,21.11,200
+cws,wunderground,IMELBO3498,186,2/12/2022,26.06,200
+cws,wunderground,IMELBO3498,186,3/12/2022,33.11,200
+cws,wunderground,IMELBO3498,186,4/12/2022,35.83,200
+cws,wunderground,IMELBO3498,186,5/12/2022,19.8,200
+cws,wunderground,IMELBO3498,186,6/12/2022,22.78,200
+cws,wunderground,IMELBO3498,186,7/12/2022,21.94,200
+cws,wunderground,IMELBO3498,186,8/12/2022,17.44,200
+cws,wunderground,IMELBO3498,186,9/12/2022,19.56,200
+cws,wunderground,IMELBO3498,186,10/12/2022,28.44,200
+cws,wunderground,IMELBO3498,186,11/12/2022,29.89,200
+cws,wunderground,IMELBO3498,186,12/12/2022,19.11,200
+cws,wunderground,IMELBO3498,186,13/12/2022,17.72,200
+cws,wunderground,IMELBO3498,186,14/12/2022,16.33,200
+cws,wunderground,IMELBO3498,186,15/12/2022,18.5,200
+cws,wunderground,IMELBO3498,186,16/12/2022,20.56,200
+cws,wunderground,IMELBO3498,186,17/12/2022,24.33,200
+cws,wunderground,IMELBO3498,186,18/12/2022,25.39,200
+cws,wunderground,IMELBO3498,186,19/12/2022,27.39,200
+cws,wunderground,IMELBO3498,186,20/12/2022,29.44,200
+cws,wunderground,IMELBO3498,186,21/12/2022,30.67,200
+cws,wunderground,IMELBO3498,186,22/12/2022,24.44,200
+cws,wunderground,IMELBO3498,186,23/12/2022,26.17,200
+cws,wunderground,IMELBO3498,186,24/12/2022,26.67,200
+cws,wunderground,IMELBO3498,186,25/12/2022,34.44,200
+cws,wunderground,IMELBO3498,186,26/12/2022,32.83,200
+cws,wunderground,IMELBO3498,186,27/12/2022,39.56,200
+cws,wunderground,IMELBO3498,186,28/12/2022,29.11,200
+cws,wunderground,IMELBO3498,186,29/12/2022,19.94,200
+cws,wunderground,IMELBO3498,186,30/12/2022,28.83,200
+cws,wunderground,IMELBO3498,186,31/12/2022,31.94,200
+cws,wunderground,IMELBO3498,186,1/01/2023,38.11,200
+cws,wunderground,IMELBO3498,186,2/01/2023,33.83,200
+cws,wunderground,IMELBO3498,186,3/01/2023,23.11,200
+cws,wunderground,IMELBO3498,186,4/01/2023,16.72,200
+cws,wunderground,IMELBO3498,186,5/01/2023,23.39,200
+cws,wunderground,IMELBO3498,186,6/01/2023,27.22,200
+cws,wunderground,IMELBO3498,186,7/01/2023,31.22,200
+cws,wunderground,IMELBO3498,186,8/01/2023,34.28,200
+cws,wunderground,IMELBO3498,186,9/01/2023,30.22,200
+cws,wunderground,IMELBO3498,186,10/01/2023,25.78,200
+cws,wunderground,IMELBO3498,186,11/01/2023,35.28,200
+cws,wunderground,IMELBO3498,186,12/01/2023,26.94,200
+cws,wunderground,IMELBO3498,186,13/01/2023,28.22,200
+cws,wunderground,IMELBO3498,186,14/01/2023,38.78,200
+cws,wunderground,IMELBO3498,186,15/01/2023,23.22,200
+cws,wunderground,IMELBO3498,186,16/01/2023,28.78,200
+cws,wunderground,IMELBO3498,186,17/01/2023,38.78,200
+cws,wunderground,IMELBO3498,186,18/01/2023,22,200
+cws,wunderground,IMELBO3498,186,19/01/2023,20.78,200
+cws,wunderground,IMELBO3498,186,20/01/2023,24.61,200
+cws,wunderground,IMELBO3498,186,21/01/2023,27.06,200
+cws,wunderground,IMELBO3498,186,22/01/2023,26.78,200
+cws,wunderground,IMELBO3498,186,23/01/2023,29.89,200
+cws,wunderground,IMELBO3498,186,24/01/2023,28.83,200
+cws,wunderground,IMELBO3498,186,25/01/2023,31.94,200
+cws,wunderground,IMELBO3498,186,26/01/2023,23.72,200
+cws,wunderground,IMELBO3498,186,27/01/2023,29.11,200
+cws,wunderground,IMELBO3498,186,28/01/2023,35.33,200
+cws,wunderground,IMELBO3498,186,29/01/2023,23.78,200
+cws,wunderground,IMELBO3498,186,30/01/2023,22.44,200
+cws,wunderground,IMELBO3498,186,31/01/2023,24.44,200
+cws,wunderground,IMELBO3498,186,1/02/2023,21.89,200
+cws,wunderground,IMELBO3498,186,2/02/2023,20.94,200
+cws,wunderground,IMELBO3498,186,3/02/2023,19.67,200
+cws,wunderground,IMELBO3498,186,4/02/2023,23.28,200
+cws,wunderground,IMELBO3498,186,5/02/2023,20.83,200
+cws,wunderground,IMELBO3498,186,6/02/2023,22.83,200
+cws,wunderground,IMELBO3498,186,7/02/2023,23.56,200
+cws,wunderground,IMELBO3498,186,8/02/2023,24.56,200
+cws,wunderground,IMELBO3498,186,9/02/2023,30.11,200
+cws,wunderground,IMELBO3498,186,10/02/2023,28.56,200
+cws,wunderground,IMELBO3498,186,11/02/2023,30.39,200
+cws,wunderground,IMELBO3498,186,12/02/2023,22,200
+cws,wunderground,IMELBO3498,186,13/02/2023,22.67,200
+cws,wunderground,IMELBO3498,186,14/02/2023,23.94,200
+cws,wunderground,IMELBO3498,186,15/02/2023,34.5,200
+cws,wunderground,IMELBO3498,186,16/02/2023,39,200
+cws,wunderground,IMELBO3498,186,17/02/2023,42.28,200
+cws,wunderground,IMELBO3498,186,18/02/2023,25.56,200
+cws,wunderground,IMELBO3498,186,19/02/2023,29.22,200
+cws,wunderground,IMELBO3498,186,20/02/2023,27.67,200
+cws,wunderground,IMELBO3498,186,21/02/2023,22.78,200
+cws,wunderground,IMELBO3498,186,22/02/2023,31.33,200
+cws,wunderground,IMELBO3498,186,23/02/2023,32.94,200
+cws,wunderground,IMELBO3498,186,24/02/2023,34.11,200
+cws,wunderground,IMELBO3498,186,25/02/2023,26.94,200
+cws,wunderground,IMELBO3498,186,26/02/2023,26.89,200
+cws,wunderground,IMELBO3498,186,27/02/2023,20.61,200
+cws,wunderground,IMELBO3498,186,28/02/2023,17.11,200
+bom,bom,Essendon Airport,200,1/12/2022,19.3,200
+bom,bom,Essendon Airport,200,2/12/2022,23.9,200
+bom,bom,Essendon Airport,200,3/12/2022,31.2,200
+bom,bom,Essendon Airport,200,4/12/2022,34.1,200
+bom,bom,Essendon Airport,200,5/12/2022,19,200
+bom,bom,Essendon Airport,200,6/12/2022,20.7,200
+bom,bom,Essendon Airport,200,7/12/2022,20.3,200
+bom,bom,Essendon Airport,200,8/12/2022,16.8,200
+bom,bom,Essendon Airport,200,9/12/2022,18.3,200
+bom,bom,Essendon Airport,200,10/12/2022,26.5,200
+bom,bom,Essendon Airport,200,11/12/2022,28.6,200
+bom,bom,Essendon Airport,200,12/12/2022,17.8,200
+bom,bom,Essendon Airport,200,13/12/2022,17.7,200
+bom,bom,Essendon Airport,200,14/12/2022,16.3,200
+bom,bom,Essendon Airport,200,15/12/2022,17.4,200
+bom,bom,Essendon Airport,200,16/12/2022,19.7,200
+bom,bom,Essendon Airport,200,17/12/2022,22.4,200
+bom,bom,Essendon Airport,200,18/12/2022,24,200
+bom,bom,Essendon Airport,200,19/12/2022,25.6,200
+bom,bom,Essendon Airport,200,20/12/2022,27.6,200
+bom,bom,Essendon Airport,200,21/12/2022,29.3,200
+bom,bom,Essendon Airport,200,22/12/2022,25.2,200
+bom,bom,Essendon Airport,200,23/12/2022,24.1,200
+bom,bom,Essendon Airport,200,24/12/2022,25,200
+bom,bom,Essendon Airport,200,25/12/2022,32.6,200
+bom,bom,Essendon Airport,200,26/12/2022,31.4,200
+bom,bom,Essendon Airport,200,27/12/2022,37.5,200
+bom,bom,Essendon Airport,200,28/12/2022,26.3,200
+bom,bom,Essendon Airport,200,29/12/2022,19.3,200
+bom,bom,Essendon Airport,200,30/12/2022,27.3,200
+bom,bom,Essendon Airport,200,31/12/2022,30.1,200
+bom,bom,Essendon Airport,200,1/01/2023,36.5,200
+bom,bom,Essendon Airport,200,2/01/2023,33.1,200
+bom,bom,Essendon Airport,200,3/01/2023,22.5,200
+bom,bom,Essendon Airport,200,4/01/2023,18.3,200
+bom,bom,Essendon Airport,200,5/01/2023,22.6,200
+bom,bom,Essendon Airport,200,6/01/2023,26.6,200
+bom,bom,Essendon Airport,200,7/01/2023,31.2,200
+bom,bom,Essendon Airport,200,8/01/2023,32.6,200
+bom,bom,Essendon Airport,200,9/01/2023,28.4,200
+bom,bom,Essendon Airport,200,10/01/2023,24.4,200
+bom,bom,Essendon Airport,200,11/01/2023,33,200
+bom,bom,Essendon Airport,200,12/01/2023,26.3,200
+bom,bom,Essendon Airport,200,13/01/2023,26.9,200
+bom,bom,Essendon Airport,200,14/01/2023,38.2,200
+bom,bom,Essendon Airport,200,15/01/2023,20.9,200
+bom,bom,Essendon Airport,200,16/01/2023,28.5,200
+bom,bom,Essendon Airport,200,17/01/2023,37.8,200
+bom,bom,Essendon Airport,200,18/01/2023,19,200
+bom,bom,Essendon Airport,200,19/01/2023,19.6,200
+bom,bom,Essendon Airport,200,20/01/2023,23,200
+bom,bom,Essendon Airport,200,21/01/2023,25.4,200
+bom,bom,Essendon Airport,200,22/01/2023,25.4,200
+bom,bom,Essendon Airport,200,23/01/2023,28.2,200
+bom,bom,Essendon Airport,200,24/01/2023,28.8,200
+bom,bom,Essendon Airport,200,25/01/2023,31.6,200
+bom,bom,Essendon Airport,200,26/01/2023,23.4,200
+bom,bom,Essendon Airport,200,27/01/2023,27.8,200
+bom,bom,Essendon Airport,200,28/01/2023,35,200
+bom,bom,Essendon Airport,200,29/01/2023,23.6,200
+bom,bom,Essendon Airport,200,30/01/2023,21.4,200
+bom,bom,Essendon Airport,200,31/01/2023,23.3,200
+bom,bom,Essendon Airport,200,1/02/2023,21.8,200
+bom,bom,Essendon Airport,200,2/02/2023,21.9,200
+bom,bom,Essendon Airport,200,3/02/2023,19.1,200
+bom,bom,Essendon Airport,200,4/02/2023,23,200
+bom,bom,Essendon Airport,200,5/02/2023,20.1,200
+bom,bom,Essendon Airport,200,6/02/2023,21.5,200
+bom,bom,Essendon Airport,200,7/02/2023,22.1,200
+bom,bom,Essendon Airport,200,8/02/2023,23.1,200
+bom,bom,Essendon Airport,200,9/02/2023,28.5,200
+bom,bom,Essendon Airport,200,10/02/2023,27,200
+bom,bom,Essendon Airport,200,11/02/2023,29.7,200
+bom,bom,Essendon Airport,200,12/02/2023,21.7,200
+bom,bom,Essendon Airport,200,13/02/2023,21.5,200
+bom,bom,Essendon Airport,200,14/02/2023,23.1,200
+bom,bom,Essendon Airport,200,15/02/2023,33.8,200
+bom,bom,Essendon Airport,200,16/02/2023,37.6,200
+bom,bom,Essendon Airport,200,17/02/2023,41.3,200
+bom,bom,Essendon Airport,200,18/02/2023,24.4,200
+bom,bom,Essendon Airport,200,19/02/2023,28.8,200
+bom,bom,Essendon Airport,200,20/02/2023,26.3,200
+bom,bom,Essendon Airport,200,21/02/2023,22.1,200
+bom,bom,Essendon Airport,200,22/02/2023,30.6,200
+bom,bom,Essendon Airport,200,23/02/2023,32.4,200
+bom,bom,Essendon Airport,200,24/02/2023,33,200
+bom,bom,Essendon Airport,200,25/02/2023,27.3,200
+bom,bom,Essendon Airport,200,26/02/2023,26.3,200
+bom,bom,Essendon Airport,200,27/02/2023,20.7,200
+bom,bom,Essendon Airport,200,28/02/2023,16.8,200
