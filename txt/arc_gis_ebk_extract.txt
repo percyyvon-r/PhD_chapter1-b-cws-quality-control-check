@@ -1,0 +1,177 @@
+#-----------------
+# Change into UTM
+#-----------------
+import arcpy
+import os
+gdb = r"C:\Users\percy\Documents\ArcGIS\Projects\EBK_all_time\EBK_all_time.gdb"
+input_fc = os.path.join(gdb, "cws_pwrs")  # replace with your actual feature class name
+output_fc = os.path.join(gdb, "cws_pwrs_utm")
+
+# Define UTM spatial reference (e.g., UTM zone 55S for southern hemisphere)
+utm_spatial_ref = arcpy.SpatialReference(32755)  
+
+# Project the feature class
+arcpy.Project_management(
+    in_dataset=input_fc,
+    out_dataset=output_fc,
+    out_coor_system=utm_spatial_ref
+)
+
+print("Projection to UTM completed.")
+
+#------------
+# EBK per day
+#------------
+import arcpy
+import os
+
+gdb = r"C:\Users\percy\Documents\ArcGIS\Projects\EBK_all_time\EBK_all_time.gdb"
+all_points = os.path.join(gdb, "cws_pwrs_utm")
+
+output_folder = r"C:\Users\percy\Documents\studies\new_approach_uhi\crowdQC_to_EBK\output2"
+
+# Check out Geostatistical Analyst extension
+arcpy.CheckOutExtension("GeoStats")
+
+# Get unique dates where source = 'cws'
+dates = set()
+with arcpy.da.SearchCursor(all_points, ["Date", "source"]) as cursor:
+    for date_val, source_val in cursor:
+        if source_val == 'cws':
+            dates.add(date_val)
+
+dates = sorted(list(dates))
+
+for d in dates:
+    out_ga_layer = f"EBK_layer_{str(d).replace('-', '')}"  # unique name per date
+    where_clause = f"source = 'cws' AND Date = date '{d}'"
+    layer_name = "temp_cws_layer"
+
+    arcpy.MakeFeatureLayer_management(all_points, layer_name, where_clause)
+
+    raster_out = os.path.join(output_folder, f"EBK_cws_{str(d).replace('-', '')}.tif")
+
+    arcpy.EmpiricalBayesianKriging_ga(
+        in_features=layer_name,
+        z_field="ta_int",
+        out_ga_layer=out_ga_layer,
+        out_raster=raster_out,
+        cell_size=100,
+        transformation_type="NONE",
+        max_local_points=50,
+        overlap_factor=1,
+        number_semivariograms=100,
+        search_neighborhood="NBRTYPE=StandardCircular RADIUS=1000 ANGLE=0 NBR_MAX=15 NBR_MIN=10 SECTOR_TYPE=FOUR_SECTORS"
+    )
+
+    print(f"EBK done for date {d}")
+
+#------------------------
+## Unique point of PWRS
+#------------------------
+
+import arcpy
+import os
+
+input_fc = r"C:\Users\percy\Documents\ArcGIS\Projects\EBK_all_time\EBK_all_time.gdb\cws_pwrs_utm"
+output_folder = r"C:\Users\percy\Documents\studies\new_approach_uhi"
+output_shp = os.path.join(output_folder, "pwrs_unique_points.shp")
+
+# Step 1: Make layer filtering source == 'pwrs'
+where_clause = "source = 'pwrs'"
+arcpy.MakeFeatureLayer_management(input_fc, "pwrs_layer", where_clause)
+
+# Step 2: Collect unique coordinates and p_id combinations to avoid duplicates
+unique_records = {}
+with arcpy.da.SearchCursor("pwrs_layer", ["p_id", "lon", "lat", "OID@"]) as cursor:
+    for p_id, lon, lat, oid in cursor:
+        key = (p_id, lon, lat)
+        if key not in unique_records:
+            unique_records[key] = oid
+
+# Step 3: Prepare a where clause to select only unique OIDs
+unique_oids = list(unique_records.values())
+unique_oids_str = ",".join(map(str, unique_oids))
+unique_where_clause = f"OBJECTID IN ({unique_oids_str})"
+
+# Step 4: Make a layer with only unique points
+arcpy.MakeFeatureLayer_management("pwrs_layer", "pwrs_unique_layer", unique_where_clause)
+
+# Step 5: Export unique points to shapefile with only selected fields
+
+# Create a new feature class with only the required fields
+# Field mapping string to keep only p_id, source, lon, lat and geometry (Shape)
+field_mappings = arcpy.FieldMappings()
+for field_name in ["p_id", "source", "lon", "lat"]:
+    fm = arcpy.FieldMap()
+    fm.addInputField("pwrs_unique_layer", field_name)
+    field_mappings.addFieldMap(fm)
+
+arcpy.FeatureClassToFeatureClass_conversion(
+    "pwrs_unique_layer",
+    output_folder,
+    "pwrs_unique_points.shp",
+    field_mapping=field_mappings
+)
+
+print(f"Unique pwrs points shapefile created at: {output_shp}")
+
+#--------
+# Extract
+#--------
+
+import arcpy
+import os
+import re
+
+arcpy.CheckOutExtension("Spatial")
+
+points_shp = r"C:\Users\percy\Documents\studies\new_approach_uhi\pwrs_unique_points.shp"
+raster_folder = r"C:\Users\percy\Documents\studies\new_approach_uhi\crowdQC_to_EBK\output2"
+output_csv = r"C:\Users\percy\Documents\studies\new_approach_uhi\crowdQC_to_EBK\extracted_pwrs_taint.csv"
+temp_extract_folder = r"C:\Users\percy\Documents\studies\new_approach_uhi\temp_extract"
+
+if not os.path.exists(temp_extract_folder):
+    os.makedirs(temp_extract_folder)
+
+arcpy.MakeFeatureLayer_management(points_shp, "pwrs_points_lyr")
+
+with open(output_csv, 'w', newline='') as csvfile:
+    writer = csv.DictWriter(csvfile, fieldnames=['p_id', 'Date', 'Extracted_ta_int'])
+    writer.writeheader()
+
+    for raster_file in os.listdir(raster_folder):
+        if raster_file.endswith(".tif"):
+            raster_path = os.path.join(raster_folder, raster_file)
+            match = re.search(r'(\d{8})', raster_file)
+            if not match:
+                print(f"Skipping file with no date: {raster_file}")
+                continue
+            date_str = match.group(1)
+            date_formatted = f"{date_str[:4]}-{date_str[4:6]}-{date_str[6:]}"
+
+            print(f"Extracting raster values from {raster_file} for date {date_formatted}")
+
+            out_point_features = os.path.join(temp_extract_folder, f"temp_extract_points_{date_str}.shp")
+
+            if arcpy.Exists(out_point_features):
+                arcpy.Delete_management(out_point_features)
+
+            try:
+                arcpy.sa.ExtractValuesToPoints("pwrs_points_lyr", raster_path, out_point_features, interpolate_values="NONE", add_attributes="VALUE_ONLY")
+            except Exception as e:
+                print(f"Extraction failed for {raster_file}: {e}")
+                continue
+
+            if not arcpy.Exists(out_point_features):
+                print(f"Extraction output not created for {raster_file}, skipping.")
+                continue
+
+            with arcpy.da.SearchCursor(out_point_features, ["p_id", "RASTERVALU"]) as cursor:
+                for p_id, raster_val in cursor:
+                    writer.writerow({'p_id': p_id, 'Date': date_formatted, 'Extracted_ta_int': raster_val})
+
+            arcpy.Delete_management(out_point_features)
+
+arcpy.CheckInExtension("Spatial")
+print("Extraction complete.")
